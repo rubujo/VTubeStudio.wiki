@@ -1,0 +1,1 @@
+<img src="https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/kspDoki.png" width="24" /> 如果本使用手冊沒有回答到您的問題，請在 [VTube Studio Discord](https://discord.gg/VTubeStudio) <a href="https://discord.gg/VTubeStudio"><img src="https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/discord_logo_new.png" width="34" /></a> 伺服器中詢問！
