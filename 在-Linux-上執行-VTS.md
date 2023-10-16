@@ -63,4 +63,4 @@
 *  `$source env/bin/activate`
 *  `$python facetracker.py -c 0 -W 1280 -H 720 --discard-after 0 --scan-every 0 --no-3d-adapt 1 --max-feature-updates 900`
 
-請注意，`-c 0` 代表是您的鏡頭。它通常是 `0`，但如果您有多個鏡頭（例如 Valve Index 上的鏡頭）時，您可能需要在此處使用不同的數字（嘗試 `1`、`2`、...）
+請注意，`-c 0` 代表是您的攝影機。它通常是 `0`，但如果您有多個攝影機（例如 Valve Index 上的攝影機）時，您可能需要在此處使用不同的數字（嘗試 `1`、`2`、...）
