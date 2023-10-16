@@ -1,13 +1,13 @@
-## VTube Studio Models
+## VTube Studio 模型
 
-All files VTube Studio generates to save your model setup and meta data are fully human-readable, not encrypted and use a JSON format.
+VTube Studio 為儲存模型設定和詮釋資料而產生的全部檔案，都是完全人可讀的，沒有加密，並使用 JSON 格式。
 
-Currently, VTube Studio saves all model-related configuration data in a file right next to your Live2D model. The file is called:
+目前，VTube Studio 將所有與模型相關的設定資料儲存在您的 Live2D 模型旁邊的一個檔案中。該檔案的名稱為：
 
-**\<Your-Live2D-Model-Name\>.vtube.json**
+**\<您的-Live2D-模型-名稱\>.vtube.json**
 
-There is no documentation available for the file format at this point, but if you’re interested, just open them up in your favorite text editor. Most things should be relatively self-explanatory. But please be advised that manipulating your model files manually may result in broken files so please be careful.
+目前還沒有關於此檔案格式的說明文件，但如果您有興趣，只需要在您最喜歡的文字編輯器中開啟它們即可。大部分內容應該不言而喻。但請注意，手動編輯模型檔案可能會導致檔案損壞，因此請務必小心。
 
-## Auto-backups
+## 自動備份
 
-When you modify any model settings in VTube Studio, the model file is automatically saved instantly. Also, VTube Studio checks every 5 minutes if the currently loaded model was modified and if it was, it saves a safety-copy into the `"Backups"` folder next to the `"Live2DModels"` folder.
+當您在 VTube Studio 中修改任何模型設定時，模型檔案會立即自動儲存。此外，VTube Studio 每 5 分鐘會檢查一次目前載入的模型是否有被修改過，如果有修改過，則會將安全副本儲存到`「Live2DModels」`資料夾旁邊的`「Backups」`資料夾中。
