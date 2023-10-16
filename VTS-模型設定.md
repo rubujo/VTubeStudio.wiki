@@ -63,7 +63,7 @@ The general idea is:
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/bunny_point.png|alt="重要要點！"|height=59px|width=189px]]<br/>
 If your model doesn't move despite the Live2D parameter clearly moving in the VTS model config, the cause is most likely an expression, an animation or the physics system overwriting the value from the face tracking. This is explained in detail in the chapter:
 
-[Interaction between Animations, Expressions, Face Tracking, Physics, etc.](https://github.com/rubujo/VTubeStudio/wiki/Interaction-between-Animations%2C-Tracking%2C-Physics%2C-etc.)
+[動畫、追蹤、物理等之間的互動](https://github.com/rubujo/VTubeStudio/wiki/動畫、追蹤、物理等之間的互動)
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/hint_bottom.png]]
 
 ## Supported INPUT parameters (face tracking, etc.)
@@ -108,7 +108,7 @@ VTube Studio currently supports the following input parameters that can be mappe
 | **FaceAngry** | detects angry face<br/>(EXPERIMENTAL, not recommended) | ✔️ | ❌ | ❌  |❌  |❌  |
 
 
-The webcam-version of VTube Studio also supports hand-tracking. The hand-tracking parameter list can be found here: https://github.com/rubujo/VTubeStudio/wiki/Hand-Tracking
+The webcam-version of VTube Studio also supports hand-tracking. The hand-tracking parameter list can be found here: https://github.com/rubujo/VTubeStudio/wiki/手部追蹤
 
 ## Hotkey Settings and Types
 

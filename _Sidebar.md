@@ -36,7 +36,7 @@ VTS 使用手冊
 * [[手部追蹤]]
 * [[唇音同步]]
 * [[使用單一網路攝影機或 iPhone／Android 裝置控制多個模型]]
-* [連接問題＆故障排除](https://github.com/rubujo/VTubeStudio/wiki/連接問題＆故障排除)
+* [連線問題＆故障排除](https://github.com/rubujo/VTubeStudio/wiki/連線問題＆故障排除)
 * [[拍攝／分享螢幕截圖]]
 * [[物品系統]]
 * [[Live2D 物品]]

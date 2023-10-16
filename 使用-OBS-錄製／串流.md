@@ -11,7 +11,7 @@
 * It is fast (almost no CPU usage).
 * The video is high-quality and supports transparency (no green-screen needed).
 * It does not capture the VTube Studio UI.
-* It supports any number of VTube Studio windows at the same time (see [here](https://github.com/rubujo/VTubeStudio/wiki/Starting-without-Steam) for info on how to start VTube Studio multiple times).
+* It supports any number of VTube Studio windows at the same time (see [here](https://github.com/rubujo/VTubeStudio/wiki/不使用-Steam-啟動) for info on how to start VTube Studio multiple times).
 
 To be able to use this, you must first install the Spout2 plugin for OBS.
 
@@ -95,7 +95,7 @@ Make sure you have actually turned on the Virtual Webcam in VTube Studio. Go to 
 
 ### OBS cannot capture VTube Studio
 
-Try starting both OBS and VTS as admin. For more info on how to do that check out [this page](https://github.com/rubujo/VTubeStudio/wiki/Starting-as-Admin).
+Try starting both OBS and VTS as admin. For more info on how to do that check out [this page](https://github.com/rubujo/VTubeStudio/wiki/以系統管理員身分啟動).
 
 Also, some apps like **"RTSS Rivatuner"** can prevent OBS from capturing certain apps like VTube Studio.
 

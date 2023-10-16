@@ -2,7 +2,7 @@
 ## What is this?
 You can connect your Twitch account to VTube Studio and trigger various things to happen in the app based on what happens in your Twitch channel.
 
-This will not include functionality like triggering hotkeys, etc. but will be focused on fun, self-contained functionality you can play around with. For more practical Twitch-intagration, please check out the [VTube Studio plugins people have made for Twitch-integration](https://github.com/rubujo/VTubeStudio/wiki/Plugins).
+This will not include functionality like triggering hotkeys, etc. but will be focused on fun, self-contained functionality you can play around with. For more practical Twitch-intagration, please check out the [VTube Studio plugins people have made for Twitch-integration](https://github.com/rubujo/VTubeStudio/wiki/外掛程式).
 
 ## How to use this?
 

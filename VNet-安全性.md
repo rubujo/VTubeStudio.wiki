@@ -31,4 +31,4 @@
 
 **超級詳細的版本：**
 
-連結：["VNet 序列圖和安全詳細資訊"](https://denchisoft.com/wp-content/uploads/2023/04/vnet_setup_v1.pdf)
+連結：[「VNet 序列圖和安全詳細資訊」](https://denchisoft.com/wp-content/uploads/2023/04/vnet_setup_v1.pdf)

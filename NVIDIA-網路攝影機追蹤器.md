@@ -111,7 +111,7 @@ Some older USB ports are not fast enough to support full 60 FPS streaming at hig
 
 ### 9) Run VTube Studio as admin
 
-Sometimes it can help to start VTube Studio as admin. Check [this page](https://github.com/rubujo/VTubeStudio/wiki/Starting-as-Admin) for more info.
+Sometimes it can help to start VTube Studio as admin. Check [this page](https://github.com/rubujo/VTubeStudio/wiki/以系統管理員身分啟動) for more info.
 
 ### 10) Check your camera in OBS
 

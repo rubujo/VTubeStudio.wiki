@@ -1,6 +1,6 @@
 VTube Studio lets you upload and download content using the **Steam Workshop**.
 
-Currently, you can upload models and [items](https://github.com/rubujo/VTubeStudio/wiki/Item-System) to the [Workshop](https://steamcommunity.com/app/1325860/workshop/).
+Currently, you can upload models and [物品](https://github.com/rubujo/VTubeStudio/wiki/物品系統) to the [工作坊](https://steamcommunity.com/app/1325860/workshop/).
 
 You can upload/download/browse Workshop content directly from within VTube Studio. You can also browse it on the Steam website: https://steamcommunity.com/app/1325860/workshop/
 

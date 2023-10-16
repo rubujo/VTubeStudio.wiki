@@ -18,7 +18,7 @@ First, set up your 3D model like you normally would in VSeeFace. No special setu
 
 ### Setting up VTube Studio
 
-Next, [download](https://github.com/rubujo/VTubeStudio/wiki/Introduction-&-Requirements) and start VTube Studio on your iPhone/iPad. For a list of supported iOS devices, check the page "[Introduction & Requirements](https://github.com/rubujo/VTubeStudio/wiki/Introduction-&-Requirements)".
+Next, [download](https://github.com/rubujo/VTubeStudio/wiki/介紹＆需求) and start VTube Studio on your iPhone/iPad. For a list of supported iOS devices, check the page "[介紹＆需求](https://github.com/rubujo/VTubeStudio/wiki/介紹＆需求)".
 
 In VTube Studio, there are three icons in the main menu relevant for using the app with VSeeFace.
 
@@ -69,7 +69,7 @@ If VSeeFace and VTube Studio can't establish a connection, that's usually relate
 * Your PC and iPhone/iPad are not on the same WiFi/local network. If your router has multiple WiFi networks, try all of them.
 * The network is not set to "Private" on your PC. Make sure it is.
 
-All those issues and more are explained in detail on the page about [connection issues in VTube Studio](https://github.com/rubujo/VTubeStudio/wiki/Connection-Issues-&-Troubleshooting). All of the issues listed on that page also apply to the VSeeFace connection.
+All those issues and more are explained in detail on the page about [VTube Studio 的連線問題](https://github.com/rubujo/VTubeStudio/wiki/連線問題＆故障排除). All of the issues listed on that page also apply to the VSeeFace connection.
 
 You can find more info and VSeeFace-specific troubleshooting steps on the VSeeFace website, https://www.vseeface.icu/
 

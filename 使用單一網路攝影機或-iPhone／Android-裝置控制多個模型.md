@@ -10,7 +10,7 @@ To do that, you first have to start VTube Studio multiple times. You can do that
 </p>
 <br/>
 
-Alternatively, use the `start_without_steam.bat` file next to the main VTube Studio `.exe` file, see ["Starting VTube Studio without Steam"](https://github.com/rubujo/VTubeStudio/wiki/Starting-without-Steam). Now you have VTube Studio running multiple times.
+Alternatively, use the `start_without_steam.bat` file next to the main VTube Studio `.exe` file, see ["不使用 Steam 啟動 VTube Studio"](https://github.com/rubujo/VTubeStudio/wiki/不使用-Steam-啟動). Now you have VTube Studio running multiple times.
 
 ## Using one webcam to control multiple VTube Studio Instances
 

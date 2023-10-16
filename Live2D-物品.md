@@ -1,10 +1,10 @@
 **注意：** This page uses the words _"item"_, _"asset"_ and _"prop"_. They refer to the same thing.
 
-For information about items/assets/props in _VTube Studio_ in general, check out [this other page](https://github.com/rubujo/VTubeStudio/wiki/Item-System).
+For information about items/assets/props in _VTube Studio_ in general, check out [this other page](https://github.com/rubujo/VTubeStudio/wiki/物品系統).
 
 ## What are Live2D Items?
 
-In addition to [normal PNG, JPG and animated assets](https://github.com/rubujo/VTubeStudio/wiki/Item-System) (GIF, etc.), VTube Studio now supports adding Live2D-props into the scene. You can also attach them to your model. With this, you can create props that react to face-tracking, have physics and can even have their own hotkeys to trigger expressions and animations in the prop Live2D models.
+In addition to [normal PNG, JPG and animated assets](https://github.com/rubujo/VTubeStudio/wiki/物品系統) (GIF, etc.), VTube Studio now supports adding Live2D-props into the scene. You can also attach them to your model. With this, you can create props that react to face-tracking, have physics and can even have their own hotkeys to trigger expressions and animations in the prop Live2D models.
 
 You could for example have animated hats, guns that aim depending on your face angle and shoot when you click with your mouse or glasses that properly rotate with your head. Live2D props also support physics.
 
@@ -18,7 +18,7 @@ When set up correctly, their physics setup will also react when they're attached
 
 You load them like regular items. You can also filter the item list to only show Live2D items (see image below). Options like **"flip"** and **"item order"** are available for Live2D items as well.
 
-[Just like normal items](https://github.com/rubujo/VTubeStudio/wiki/Item-System), Live2D items are read from the "Items" folder. Any folder in the "Items" folder that contains a **valid VTube Studio model** will be considered a Live2D item, so you can copy any model you want in there and it show up in the items list.
+[Just like normal items](https://github.com/rubujo/VTubeStudio/wiki/物品系統), Live2D items are read from the "Items" folder. Any folder in the "Items" folder that contains a **valid VTube Studio model** will be considered a Live2D item, so you can copy any model you want in there and it show up in the items list.
 
 When you flip a Live2D item, its X/Z axes will be inverted. That way, items like animal ears can easily be loaded into the scene twice, with one of them flipped, and they will rotate correctly.
 
