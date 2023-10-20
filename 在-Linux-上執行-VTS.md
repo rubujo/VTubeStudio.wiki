@@ -45,7 +45,7 @@
 
 並安裝執行人臉追蹤所需要的全部套件：
 
-`$pip install onnxruntime opencv-python pillow numpy==1.21.6`
+`$pip install onnxruntime opencv-python pillow numpy==1.26.1`
 
 此處 `numpy` 不同的原因，是因為我們需要舊版本的 `numpy`。需要指定特定的版本。
 
