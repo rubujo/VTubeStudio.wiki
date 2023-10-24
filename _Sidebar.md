@@ -30,8 +30,8 @@ VTS 使用手冊
 * [[不使用 Steam 啟動]]
 * [[以系統管理員身分啟動]]
 * [[復原舊版本的 VTS]]
-* [NVIDIA Broadcast 臉部追蹤器](https://github.com/rubujo/VTubeStudio/wiki/NVIDIA-網路攝影機追蹤器)
-* [Google Mediapipe 臉部追蹤器](https://github.com/rubujo/VTubeStudio/wiki/Mediapipe-網路攝影機追蹤器)
+* [NVIDIA Broadcast 人臉追蹤器](https://github.com/rubujo/VTubeStudio/wiki/NVIDIA-網路攝影機追蹤器)
+* [Google Mediapipe 人臉追蹤器](https://github.com/rubujo/VTubeStudio/wiki/Mediapipe-網路攝影機追蹤器)
 * [[Tobii 眼動追蹤器]]
 * [[手部追蹤]]
 * [[唇音同步]]

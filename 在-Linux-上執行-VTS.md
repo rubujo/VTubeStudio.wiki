@@ -4,7 +4,7 @@
 
 # 指南：在 Linux 上使用 OpenSeeFace 網路攝影機追蹤來執行 VTube Studio
 
-使用的發行版：**Arch Linux**。貨幣符號代表命令列的開始，不要包含它。
+使用的發行版：**Arch Linux**。貨幣符號代表命令列的開始，不要包括它。
 
 ## 安裝 python39
 
