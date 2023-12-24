@@ -21,6 +21,8 @@ VTS 使用手冊
 * [[載入您自己的背景]]
 * [[VTube Studio 設定]]
 * [[顯示燈光覆蓋]]
+* [[視覺效果]]
+* [[Spout2 背景]]
 * [[VTS 模型設定]]
 * [表情（貼圖／表情符號）](https://github.com/rubujo/VTubeStudio/wiki/表情（又名貼圖或表情符號）)
 * [[動畫]]
