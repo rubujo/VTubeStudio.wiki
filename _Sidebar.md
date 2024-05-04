@@ -56,6 +56,7 @@ VTS 使用手冊
 * [Steam 工作坊](https://github.com/rubujo/VTubeStudio/wiki/Steam-工作坊)
 * [如何解決延遲問題](https://github.com/rubujo/VTubeStudio/wiki/延遲故障排除)
 * [如何解決網路攝影機問題](https://github.com/rubujo/VTubeStudio/wiki/網路攝影機故障排除)
+* [[Live2D Cubism Editor 溝通]]
 * [[常見問答]]
 * [[隱私權政策、授權條款和其它條款]]
 
