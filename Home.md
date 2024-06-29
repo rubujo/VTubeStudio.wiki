@@ -8,6 +8,9 @@ VTube Studio 是一款適用於 **[iPhone／iPad](https://apps.apple.com/tw/app/
 
 此線上使用手冊包含了 VTube Studio 的所有功能以及一些教學的資訊。請向下滾動頁面並從主選單中選擇一個主題。
 
+**マニュアルの日本語訳／此使用手冊也有日本語版本，是由雨瀬 おるこ（[@Amase_Oruko](https://twitter.com/Amase_Oruko)）所翻譯：**<br>
+https://victorious-visor-592.notion.site/VTS-Wiki_JP-31c47e39f2964075902ec411160215f2
+
 **此使用手冊也有中文版本：**<br>
 **本使用手冊有由 [@Elegetic](https://github.com/Elegetic) 與 [@genthz](https://github.com/genthz) 翻譯的[簡體中文版本](https://github.com/Elegetic/VTubeStudio/wiki)以及由 [@Mouwoo](https://github.com/Mouwoo) 翻譯的[簡體中文版本](https://github.com/Mouwoo/VTubeStudio/wiki)（最新版）。**
 

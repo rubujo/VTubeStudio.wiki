@@ -184,6 +184,13 @@ Various actions can be triggered by hotkeys:
   * Loads a screen/multiply color preset for the model. Also works with Live2D Items. For more info, see ["Live2D Items"](https://github.com/rubujo/VTubeStudio/wiki/Live2D-Items).
 * **Toggle Tracker On/Off**
   * Only available on Windows/MacOS. Toggles the selected tracker on/off. Tracker can be WiFi/USB (connected smartphone) or webcam.
+* **Twitch Feature On/Off**
+  * Only available on Windows/MacOS. Turns selected Twitch feature on/off.
+* **Load Visual Effects Preset**
+  * Only available on Windows/MacOS. Load a ["Visual Effects / VFX"](https://github.com/rubujo/VTubeStudio/wiki/Visual-Effects) preset.
+* **Live2D Editor API Parameter Sync On/Off**
+  * Only available on Windows/MacOS. Turns the Live2D Editor API parameter sync on/off. For more info, see ["Live2D Cubism Editor Communication"](https://github.com/rubujo/VTubeStudio/wiki/Live2D-Cubism-Editor-Communication).
+
 
 For animations and expressions, there are a few extra settings you can use to customize fade times and animation playback behavior. For example, you can stop animations/expressions after a certain number of seconds or once the button is let go.
 
