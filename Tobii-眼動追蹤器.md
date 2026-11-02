@@ -1,61 +1,60 @@
-## What is the Tobii Tracker?
+## 什麼是 Tobii 追蹤器？
 
-On **Windows**, you can use a [Tobii Eye Tracker 5 or 4C](https://gaming.tobii.com/product/eye-tracker-5/) to improve your eye- and head-tracking data.
+在 **Windows** 上，您可以使用 [Tobii Eye Tracker 5 或 4C](https://gaming.tobii.com/product/eye-tracker-5/) 來改善眼部與頭部的追蹤資料。
 
-Other Tobii trackers are **NOT OFFICIALLY SUPPORTED OR TESTED**.
+其他 Tobii 追蹤器**未經官方支援或測試**。
 
-These are special trackers you can attach to the bottom of your screen. They don't do any facial feature tracking (like mouth, brows, etc.) but they can provide **very accurate tracking** of your **head-position/rotation** and **eye-gaze-position** on your screen.
+這些是可以安裝在螢幕底部的特殊追蹤器。它們不會進行任何面部特徵追蹤（例如嘴巴、眉毛等），但可以針對您在螢幕上的**頭部位置／旋轉**以及**視線注視位置**提供**非常精確的追蹤**。
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/tobii_tracker_img.png|alt="Tobii Eye Tracker 5"]]
 
-_**IMPORTANT:**_ If you use a **Tobii 4C Tracker**, you need to install the special beta driver version of **Tobii Experience** if you want to use head-tracking in addition to eye-tracking. For more info, check [this page](https://help.tobii.com/hc/en-us/articles/4408130344337-Head-tracking-is-no-longer-working-for-those-using-Tobii-Core). This will also be described in more detail below.
+_**重要事項：**_ 如果您使用的是 **Tobii 4C 追蹤器**，且希望在眼部追蹤之外同時使用頭部追蹤，則需要安裝 **Tobii Experience** 的特殊測試版驅動程式。如需更多資訊，請查看[此頁面](https://help.tobii.com/hc/en-us/articles/4408130344337-Head-tracking-is-no-longer-working-for-those-using-Tobii-Core)。下文亦將對此進行更詳細的說明。
 
-## How do I use it?
+## 如何使用？
 
-You can set up Tobii eye- and head-tracking on the following screen, only shown on Windows:
+您可以在以下畫面（僅在 Windows 上顯示）設定 Tobii 眼部與頭部追蹤：
 
-[[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/tobii_basic.png|alt="Tobii Eye Tracker Setup"]]
+[[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/tobii_basic.png|alt="Tobii Eye Tracker 設定"]]
 
-Make sure your Tobii eye-tracker is connected to your PC and works (outside of VTube Studio). To make sure that is the case, follow the setup guide provided by Tobii for the tracker, including **installing all required drivers/software** and properly **calibrating the Tobii tracker**.
+請確保您的 Tobii 眼動追蹤器已連接至電腦且運作正常（在 VTube Studio 之外）。為確認這一點，請遵循 Tobii 為該追蹤器提供的設定指南，包括**安裝所有必要的驅動程式／軟體**以及正確**校準 Tobii 追蹤器**。
 
-### For Tobii Eye Tracker 5
+### 針對 Tobii Eye Tracker 5
 
-1. Go to https://gaming.tobii.com/getstarted/
-2. Select `"Tobii Eyetracking"`
-3. Select `"Tobii Eye Tracker 5"`
-4. Click `"Download Driver"` and install it to install `"Tobii Experience"`.
-5. Run `"Tobii Experience"` to make sure it works well with your device and calibrate it.
+1. 前往 https://gaming.tobii.com/getstarted/
+2. 選取 `"Tobii Eyetracking"`
+3. 選取 `"Tobii Eye Tracker 5"`
+4. 按一下 `"Download Driver"` 並安裝以安裝 `"Tobii Experience"`。
+5. 執行 `"Tobii Experience"` 確保其與您的裝置搭配良好並完成校準。
 
-### For Tobii Eye Tracker 4C
+### 針對 Tobii Eye Tracker 4C
 
-For the Tobii 4C, **head-tracking is not supported unless you use the beta driver**. If you do that, you may lose some of the Tobii-Windows-Accessibility features.
+針對 Tobii 4C，**除非使用測試版驅動程式，否則不支援頭部追蹤**。若使用該測試版驅動程式，您可能會失去部分 Tobii-Windows 協助工具功能。
 
-If you don't use the beta driver, you will only have eye-tracking available in VTube Studio.
+如果不使用測試版驅動程式，您在 VTube Studio 中將僅能使用眼部追蹤。
 
-1. Go to https://gaming.tobii.com/getstarted/
-2. Select `"Tobii Eyetracking"`
-3. Select `"Tobii Eye Tracker 4C"`
-4. Select `"Tobii Experience - beta only"`, then click `"Download Driver"` and install it to install `"Tobii Experience"`. If you don't want to install the beta driver, select `"Tobii Eye Tracking Core Software"` instead (but then you will not have head-tracking).
-5. Run `"Tobii Experience"` to make sure it works well with your device and calibrate it.
+1. 前往 https://gaming.tobii.com/getstarted/
+2. 選取 `"Tobii Eyetracking"`
+3. 選取 `"Tobii Eye Tracker 4C"`
+4. 選取 `"Tobii Experience - beta only"`，然後按一下 `"Download Driver"` 並安裝以安裝 `"Tobii Experience"`。如果您不想安裝測試版驅動程式，請改為選取 `"Tobii Eye Tracking Core Software"`（但如此一來將無法使用頭部追蹤）。
+5. 執行 `"Tobii Experience"` 確保其與您的裝置搭配良好並完成校準。
 
-## What can I do with it in VTube Studio?
+## 在 VTube Studio 中可以用它做什麼？
 
-VTube Studio can use the Tobii tracker to **improve** the head-tracking and eye-tracking coming from your webcam or iOS/Android device. Depending on the options you've turned on, it does the following:
+VTube Studio 可以使用 Tobii 追蹤器來**改善**來自網路攝影機或 iOS／Android 裝置的頭部與眼部追蹤。根據您開啟的選項，它會執行以下操作：
 
-* **Overwrite iPhone/webcam head X/Y/Z position and rotation** as long as the Tobii tracker detects the head.
-  * This position/rotation is very smooth and accurate. Most importantly, it does **NOT** have that annoying head-nod when you blink.
-* **Overwrite iPhone/webcam eye X/Y** as long as the Tobii tracker detects the eyes.
-  * If this is turned on, VTube Studio will also make sure the eyes will never fully close as long as the Tobii-tracker still detects your eyes. This solves the problem of eyes closing when you look down, for example on your keyboard or drawing tablet. This works well because the Tobii tracker is below your screen and very accurate, so it will be able to tell if the eyes are still open.
+* 只要 Tobii 追蹤器偵測到頭部，便**覆蓋 iPhone／網路攝影機的頭部 X/Y/Z 位置與旋轉**。
+  * 此位置／旋轉非常平滑且精確。最重要的是，眨眼時**不會**出現惱人的點頭現象。
+* 只要 Tobii 追蹤器偵測到眼睛，便**覆蓋 iPhone／網路攝影機的眼睛 X/Y**。
+  * 若開啟此選項，只要 Tobii 追蹤器仍偵測到您的眼睛，VTube Studio 就會確保眼睛永遠不會完全閉上。這解決了低頭看鍵盤或繪圖板時眼睛閉合的問題。此功能效果極佳，因為 Tobii 追蹤器位於螢幕下方且非常精準，能夠判斷眼睛是否仍然張開。
 
-You can also visualize the gaze position. This position will be shown as white bubble/circle in the VTube Studio window. The coordinates for the gaze circle are the X/Y gaze coordinates within the screen the tracker is installed on, so the shown position will only be accurate if VTube Studio is on that screen and in fullscreen mode.
+您還可以將注視位置視覺化。該位置將在 VTube Studio 視窗中顯示為白色圓圈／泡泡。注視圓圈的座標是追蹤器所在螢幕內的 X/Y 注視座標，因此僅當 VTube Studio 位於該螢幕且處於全螢幕模式時，顯示的位置才會準確。
 
-## Can I use the Tobii tracker by itself without any other webcam/phone tracking?
+## 我可以單獨使用 Tobii 追蹤器，而不搭配任何其他網路攝影機／手機追蹤嗎？
 
-That's possible, **but not recommended**. The Tobii tracker does not support things like brow/mouth/etc. tracking so if you use the Tobii tracker by itself, you're probably not going to get the general tracking quality you're looking for.
+這是可行的，**但不建議這麼做**。Tobii 追蹤器不支援眉毛／嘴巴等特徵的追蹤，因此如果單獨使用 Tobii 追蹤器，可能無法達到您期望的整體追蹤品質。
 
-## I've got issues blinking/winking with my Tobii tracker
+## 我的 Tobii 追蹤器在眨眼／閉單眼時遇到問題
 
-Make sure you haven't accidentally set the tracker to only track one eye. You can do that in the **Tobii Experience** app.
+請確認您沒有不小心將追蹤器設定為僅追蹤單眼。您可以在 **Tobii Experience** 應用程式中進行此項檢查與設定。
 
-
-[[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/tobii_experience_eyes_on.png|alt="Tobii Eye Tracker Settings: Only track one eye"]]
+[[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/tobii_experience_eyes_on.png|alt="Tobii 眼動追蹤器設定：僅追蹤單眼"]]

@@ -1,103 +1,100 @@
-## Settings File
+## 設定檔案
 
-After clicking the settings icon (gear icon) in the main menu, the settings screen will be shown. It has several tabs, a help icon (links to this manual) and a language selector button that lets you change the interface language (app restart needed).
+按一下主選單中的設定圖示（齒輪圖示）後，將會顯示設定畫面。它包含多個分頁、一個說明圖示（連結至本手冊），以及一個允許您變更介面語言的語言選擇器按鈕（需要重新啟動應用程式）。
 
-Global (not related to a specific model) setting are saved in this file:<br/>
+全域（非特定模型）設定儲存在以下檔案中：
 
-`<VTS-App-Path>/VTube Studio_Data/StreamingAssets/Config/vts_config.json`<br/>
+`<VTS應用程式路徑>/VTube Studio_Data/StreamingAssets/Config/vts_config.json`
 
-## General Settings (Misc.)
+## 一般設定（雜項）
 
 <p float="left">
-  <img src="https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/settings_main_1.jpg" width="290" />
-  <img src="https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/settings_main_2.jpg" width="290" />
-  <img src="https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/settings_mouse.jpg" width="290" />
+  <img src="https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/settings_main_1.jpg" width="290" /> 
+  <img src="https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/settings_main_2.jpg" width="290" /> 
+  <img src="https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/settings_mouse.jpg" width="290" /> 
 </p>
 
-From here, you can purchase **VTube Studio PRO (iOS/Android only)**. On iOS, there is also a button to restore purchases on this screen.
+在此處，您可以購買 **VTube Studio PRO（僅限 iOS／Android）**。在 iOS 上，此畫面中還有一個用於恢復購買的按鈕。
 
-Furthermore, there are some general settings for hiding the VTS logo, remembering the scene (save open background and model when restarting), etc.
+此外，還有一些用於隱藏 VTS 標誌、記住場景（重新啟動時儲存開啟的背景與模型）等的一般設定。
 
-Next, there’s the "Stream to PC" setup. This is for connecting your phone to your PC to stream the face tracking data to the PC app. This will be covered in the chapter **"Connecting your Smartphone to your PC/Mac"**. On iOS devices, you can also start an USB connection as alternative to WiFi here. This is recommended as it seems to be more reliable/stable than WiFi. On Android, this option is unfortunately not available.
+接下來是「串流至電腦」設定。這是用於將手機連接到電腦，將人臉追蹤資料串流傳輸到電腦端應用程式。此部分將在**「[串流到 Mac／電腦](https://github.com/rubujo/VTubeStudio/wiki/串流到-Mac／電腦)」**章節中進行說明。在 iOS 裝置上，您也可以在此處啟動 USB 連線作為 Wi-Fi 的替代方案。建議使用 USB，因為它似乎比 Wi-Fi 更穩定可靠。在 Android 上遺憾的是目前無法使用此選項。
 
-Finally, there's the "Mouse Input Config". This allows you to use the mouse/finger position as input parameter to animate your model in addition to face tracking. You can select an **X-Range** and **Y-Range** in pixels. This range will be mapped to [-1, 1] for X and Y. With this setting, you could for example make your model follow your finger or mouse pointer with its eyes. This will also show mouse-clicks (right, left, middle) that can be used to trigger hotkeys. In the smartphone app, these mouse-clicks can be triggered by touching the screen with one finger (left-click), two fingers (right-click) and three fingers (middle-click).
+最後是「滑鼠輸入設定」。這允許您除了人臉追蹤之外，還可以使用滑鼠／手指位置作為輸入參數來為模型製作動畫。您可以選取像素單位的 **X 軸範圍**與 **Y 軸範圍**。此範圍將對應至 X 與 Y 的 [-1, 1]。透過此設定，例如可以讓模型的眼睛跟隨您的手指或滑鼠游標。這裡還會顯示可用於觸發快速鍵的滑鼠點擊（左鍵、右鍵、中鍵）。在智慧型手機應用程式中，可透過單指觸控螢幕（左鍵點擊）、雙指觸控（右鍵點擊）與三指觸控（中鍵點擊）來觸發這些滑鼠點擊。
 
-## General Settings (Voice-based Lipsync)
-
+## 一般設定（語音唇音同步）
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/mouth_vowel_example_video.gif|width=582px]]
 
-VTube Studio supports voice-based lipsync. This can replace or improve the camera mouth tracking using your voice recorded from your microphone.
+VTube Studio 支援語音唇音同步。這可以使用麥克風錄製的聲音來替代或改善攝影機的嘴部追蹤。
 
-This is now available on Windows, macOS, Android and iOS. For more info, see "[[Lipsync]]".
+此功能目前已在 Windows、macOS、Android 和 iOS 上提供。如需更多資訊，請參閱「[唇音同步](https://github.com/rubujo/VTubeStudio/wiki/唇音同步)」。
 
-## Camera Settings (iPhone/Android)
+## 攝影機設定（iPhone／Android）
 
 <p float="left">
-  <img src="https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/ar_cam_config.jpg" width="290" />
-  <img src="https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/sensitivity_settings.jpg" width="290" />
-  <img src="https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/blink_fix.jpg" width="290" />
+  <img src="https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/ar_cam_config.jpg" width="290" /> 
+  <img src="https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/sensitivity_settings.jpg" width="290" /> 
+  <img src="https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/blink_fix.jpg" width="290" /> 
 </p>
 
-This config tab will let you change settings related to rendering and the camera:
+此設定分頁可讓您變更與算繪及相機相關的設定：
 
+* **擴增實境（AR）相機設定**
+  * 變更人臉追蹤相機 FPS。這不會影響應用程式本身的影格率。
+  * 變更是否顯示相機預覽。如果您想確保臉部永遠不會顯示在智慧型手機螢幕上，可以在此處進行設定（請參閱第三張圖）。
+  * 變更是否在臉上顯示人臉遮罩。
 
-* **AR Camera Config**
-  * Change face tracking camera FPS. This does not affect the app framerate.
-  * Change whether the camera preview is shown. If you want to make sure your face is never shown on your smartphone screen, you can configure that here (see third picture).
-  * Change whether face mask is shown over your face.
+* **追蹤設定**
+  * 變更失去人臉追蹤時模型的行為。您可以讓模型在失去人臉時保持目前姿勢，或是讓它回到預設姿勢。
+  * 變更同步眨眼行為：
+    * 若選取「一律」（Always），則左眼和右眼的 EyeOpen 數值將始終設定為兩者的平均值。
+    * 若選取「當人臉轉動時」（When face is rotated），當您的頭部轉向側面過多時，雙眼的 EyeOpen 數值將會同步。這將使用頭部轉向一側時仍然可見的那隻眼睛的數值。
+  * iOS／Android 人臉追蹤器的各項靈敏度。例如，如果您的嘴巴張開得不夠大，快速的解決方法可能是增加此處的靈敏度。
 
-* **Tracking Config**
-  * Change behavior of model when face tracking is lost. You can either have the model freeze in place when your face is lost or have it return to its default pose.
-  * Change eye-blink linking behavior
-    * If "Always" is rotated, the EyeOpen values of your left and right eye will be always set to the average of both.
-    * If "When face is rotated" is selected, the EyeOpen value of your eyes will be linked when your head is rotated too much to the side. This will use the value of the eye that is still visible when your head is rotated to one side.
-  * Various sensitivities for the iOS/Android face tracker. If (for example) your mouth doesn’t open enough, a quick fix might be to increase the sensitivity here.
+* **iOS 眨眼修正**
+  * 由於 iOS 人臉追蹤近期的一個錯誤，眨眼時您的 HeadY 參數會非常輕微地向上抽動。在 Apple 官方修復之前（希望能盡快），可以使用這些滑桿來抵消這個現象。建議將 Y 設定在 30-45 左右，但請測試哪種數值適合您。X 通常可以保留為 0。根據您的 Live2D 模型，由於此效果非常輕微，您可能完全不需要進行此項設定。
 
-* **iOS Blink Fix**
-  * Due to a recent bug in iOS face tracking, your HeadY parameter will twitch upward very slightly when blinking. This can be counterbalanced using those sliders until it is fixed officially by Apple (hopefully soon). A value for Y of around 30-45 is recommended, but check what works well for you. X can be left at 0 usually. Depending on your Live2D model, you may not need this setting at all because the effect is very subtle.
+* **畫質與特效**
+  * 開啟反鋸齒（FXAA，模型邊緣更平滑，但會消耗效能，不建議在行動裝置上開啟）。
+  * 變更應用程式 FPS。VSync 表示 FPS 將與您的螢幕更新率同步。在電腦上建議開啟以防止畫面撕裂。
+  * **人臉追蹤 V2（Tracking V2）：** 新增多項實驗性的 iOS 追蹤改進。請謹慎使用！
+    * **更好的眨單眼：** 當一隻眼睛完全閉合而另一隻眼睛沒有閉合時，這會強制讓微張的眼睛張得更開一些。這使得眨單眼更容易／效果更好。
+    * **更好的皺眉：** 透過放低眉毛自動做出更多皺眉動作。這是透過偵測眉毛下壓並在該情況下扣除一定的 MouthSmile 數值來實現的。
 
-* **Quality and Effects**
-  * Turn on Anti-Aliasing (smoother model edges but costs performance, not recommended on mobile)
-  * Change app FPS. VSync means the FPS will be synced to your display update rate. This is recommended on PC to prevent screen-tearing.
-  * **Tracking V2:** Adds various experimental iOS tracking improvements. Use with caution!
-    * **Better winking:** When one eye is fully closed and the other one isn’t, this will force the partially open eye a bit more open. This makes winking easier/better.
-    * **Better frowning:** Automatically frown more by lowering your brows. This is done by detecting when the brows are down and subtracting a certain value of MouthSmile in that case.
+* **錄製螢幕**
+  * 僅限智慧型手機。讓您直接錄製螢幕畫面，包括麥克風聲音。錄製時右下角會顯示一個紅色小圓點。隨時點擊它即可停止錄製。
 
-* **Record Screen**
-  * Smartphone-only. Lets you directly record your screen including microphone sound. A small red dot will be shown at the bottom-right while recording. Tap it to stop the recording at any time
+## 攝影機設定（macOS／Windows 上的網路攝影機）
 
-## Camera Settings (Webcam on MacOS/Windows)
+從 VTube Studio 的 Steam 版本開始，您可以使用網路攝影機進行人臉追蹤。請注意，如同 iPhone／Android 版本一樣，您的網路攝影機畫面絕不會在 VTube Studio 中顯示。
 
-Starting with the Steam release of VTube Studio, you can use your webcam for face tracking. Please note that just like with iPhone/Android version, your webcam picture will never be shown within VTube Studio.
-
-**There is no way to reveal the webcam video in VTube Studio and VTube Studio has no code that would even enable it to do so.**
+**VTube Studio 中沒有任何方式可以顯示網路攝影機視訊，且 VTube Studio 也沒有任何可以實現該功能的程式碼。**
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/face_track_win.png]]
 
-Most settings here should be self-explanatory. Generally, a resolution of 1280x720 and FPS of at least 10 are recommended for decent tracking. This is especially true for eye- and blink-tracking.
+此處的大多數設定都淺顯易懂。一般而言，建議使用 1280x720 的解析度與至少 10 以上的 FPS 以獲得良好的追蹤效果。對於眼部與眨眼追蹤更是如此。
 
-When checking "Autostart cam with VTS", the camera will be started a few seconds after the scene has finished loading when starting VTube Studio.
+勾選「啟動 VTS 時，同時開啟網路攝影機」後，在啟動 VTube Studio 場景載入完成幾秒後，攝影機將會自動啟動。
 
-After starting the webcam for the first time, press "Calibrate" while looking at the camera with a neutral face. Your calibration data is saved so you don’t need to calibrate again, even after restarting VTube Studio, but if you feel like the angles of your model look wrong compared to your face, you can always recalibrate. Webcam calibration data is saved in the following file:
+首次啟動網路攝影機後，請在做出自然中立表情並直視攝影機的同時按下「校準」。您的校準資料會被儲存，因此即使重新啟動 VTube Studio 也不需要再次校準，但如果您覺得模型的角度與您的臉部相比看起來不正確，您可以隨時重新校準。網路攝影機校準資料儲存在以下檔案中：
 
-`<VTS-App-Path>/VTube Studio_Data/StreamingAssets/Config/webcam_calibration.json`
+`<VTS應用程式路徑>/VTube Studio_Data/StreamingAssets/Config/webcam_calibration.json`
 
-For details on the different tracking quality levels, please refer to the information shown when selecting them in VTube Studio. **Important: Only Level 5 allows winking.**
+有關不同人臉追蹤品質等級的詳細資訊，請參考在 VTube Studio 中選取它們時顯示的說明。**重要事項：僅第 5 級（Level 5）支援單眼眨眼。**
 
-Right after turning the camera on, the camera calibrates. You can also manually calibrate afterwards by using the button or a hotkey. This resets the face position to looking forward. **Calibration is important, so make sure to look straight at the camera with a neutral face when running it.**
+開啟攝影機後，攝影機會立即進行校準。您也可以在之後透過按鈕或快速鍵手動進行校準。這會將人臉位置重設為正視前方。**校準非常重要，因此執行校準時請務必以中立表情直視攝影機。**
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/face_track_win_2.png]]
 
-The webcam tracking settings can be used to customize the behavior of how face tracking values are calculated. Again, most are self-explanatory. Play around with different values until you find something that works for you. **"Link Eye Blinking"** and **"Webcam Parameter Calc. Mode"** will be explained in a bit more detail.
+網路攝影機追蹤設定可用於自訂計算人臉追蹤數值的行為方式。同樣地，大多數設定都一目了然。嘗試不同的數值，直到找到適合您的配置。**「同步眨眼」**與**「網路攝影機參數計算模式」**將進行更詳細的說明。
 
+### 同步眨眼：
 
-### Link Eye Blinking:
+使用此設定，可以在遇到奇怪的眨眼行為時將雙眼同步。建議將其設定為「當人臉轉動時」（When face is rotated）。其作用是：當臉部向左／右旋轉到追蹤器看不到其中一隻眼睛的程度時，將使用另一隻可見的眼睛來控制眨眼。
 
-Using this, you can link your eyes in case you have problems with weird blink behavior. It's recommended to set this to "When face is rotated". What this does is, when the face is rotated left/right to a point where one eye becomes invisible to the tracker, the other visible eye will be used to control blinking.
+### 網路攝影機參數計算模式：
 
-### Webcam Parameter Calc. Mode:
+**「自動模式（A）」（Automatic）**是舊版方式。如果這對您有效，歡迎繼續使用。這需要約 10 秒鐘的初始熱身階段（請參閱 VTube Studio 中的說明）。新的**「手動模式（B）」（Manual）**（目前為預設）模式不需要熱身，且對多數人在多數情況下可能更準確。
 
-**"Automatic"** is the old way. If this works for you, feel free to keep using it. This requires an initial ~10 second warmup phase (see instructions in VTube Studio). The new **"Manual"** (now default) mode does not require this and may be more accurate for most people in most situations.
-
-For the **"Manual"** mode, it’s important to set the sensitivity sliders to something that works for you and **always calibrate the webcam once while looking straight at it with a neutral face**. These sliders only have an effect on the webcam tracking. If you want to set sensitivities for smartphone tracking, use the same sliders in the Android/iOS version.
+對於**「手動模式（B）」**，重要的是將靈敏度滑桿設定為適合您的數值，並且**始終以中立表情直視攝影機進行一次校準**。這些滑桿僅對網路攝影機追蹤有效。如果您想為智慧型手機追蹤設定靈敏度，請在 Android／iOS 版本中使用相同的滑桿。

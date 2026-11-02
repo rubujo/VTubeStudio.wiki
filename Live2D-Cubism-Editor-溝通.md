@@ -1,57 +1,55 @@
-⚠️ **This is currently in BETA and may not work as expected (or at all). Use at your own risk and keep backups of your models!!** ⚠️
+⚠️ **此功能僅適用於 Live2D 模型師！如果您不是 Live2D 模型師，請忽略此頁面。** ⚠️ 
 
-⚠️ **This functionality is only useful for Live2D riggers!! If you are not a Live2D rigger, ignore this.** ⚠️
+VTube Studio 可以使用 **Live2D Cubism 外部應用程式**功能直接連線至 Live2D Cubism Editor。
 
-VTube Studio can connect directly to the Live2D Cubism Editor using the **Live2D Cubism External Application** functionality.
-
-This makes the following integrations possible:
-* You can send tracking data from VTS into the Live2D Cubism Editor. Having live real-time tracking movement in the Live2D physics preview window in Live2D Cubism makes setting up physics much easier since you can directly see how your physics setup reacts to face tracking movements without exporting the model. This can also be useful for recording animation directly in the Live2D Cubism Editor using tracking data from VTube Studio.
-* VTube Studio can automatically detect when you export models from the Live2D Cubism Editor. When a model is exported, VTube Studio can then automatically copy the model over into the VTube Studio model folder.
+這實現了以下整合功能：
+* 您可以將追蹤資料從 VTS 傳送至 Live2D Cubism Editor 中。在 Live2D Cubism 的物理演算預覽視窗中擁有即時的追蹤動態，可讓物理設定變得更加輕鬆，因為您無需匯出模型即可直接查看物理設定對人臉追蹤動態的反應。這在直接使用來自 VTube Studio 的追蹤資料於 Live2D Cubism Editor 中錄製動畫時也很有用。
+* VTube Studio 可以自動偵測何時從 Live2D Cubism Editor 匯出模型。當模型匯出時，VTube Studio 可以自動將模型複製到 VTube Studio 模型資料夾中。
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/live2d_api_editor_vts_2.png]]
 
-## How to set this up
+## 如何設定
 
-First, you have to make the Live2D Cubism Editor API is turned on. Select `File` => `External Application Integration settings...` and click the play icon to start the API.
+首先，您必須確保開啟了 Live2D Cubism Editor API。依序選取 `檔案` => `外部應用程式連線設定...`，然後按一下播放圖示以啟動 API。
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/live2d_api_editor_1.png]]
 
-Once that is done, start the connection to the Live2D Cubism Editor API in VTube Studio (first settings tab). If VTube Studio runs on a different PC than Live2D Cubism, you can also connect to the Live2D Cubism Editor API via the local network by turning on `"Editor runs on remote PC"` and putting in the local IP address of the PC with Live2D Cubism running on it. Make sure firewall exceptions are set up correctly for this to work.
+完成後，在 VTube Studio 中啟動與 Live2D Cubism Editor API 的連線（第一個設定分頁）。如果 VTube Studio 與 Live2D Cubism 執行在不同電腦上，您也可以透過區域網路連線至 Live2D Cubism Editor API，只需開啟「編輯器在遠端電腦上執行」並填入執行 Live2D Cubism 的電腦的區網 IP 位址即可。請確保防火牆例外規則已正確設定以使其正常運作。
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/live2d_api_editor_vts_1.png]]
 
-VTube Studio should now automatically try to connect/re-connect in the background. When it connects for the first time, you have to check the "Permission" checkbox in Live2D Cubism. Now, VTube Studio will have full access to the Live2D Cubism Editor API. VTube Studio will remember its own token so you only have to do this once.
+VTube Studio 現在應會自動在背景嘗試連線／重新連線。首次連線時，您必須在 Live2D Cubism 中勾選「允許」核取方塊。此時 VTube Studio 將擁有存取 Live2D Cubism Editor API 的完整權限。VTube Studio 會記住其權杖（Token），因此您只需操作一次。
 
-Keep in mind that VTube Studio will send all Live2D parameter values of the currently loaded model to the Live2D Cubism Editor. So syncing model movements between VTube Studio and the Live2D Cubism Editor will only really work properly if models with the same Live2D parameters are loaded in both.
+請記住，VTube Studio 會將目前載入模型的所有 Live2D 參數數值傳送至 Live2D Cubism Editor。因此，只有在兩側載入具有相同 Live2D 參數的模型時，VTube Studio 與 Live2D Cubism Editor 之間的模型動作同步才能真正正常運作。
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/live2d_api_editor_2.png]]
 
-## Live2D Editor Animation Recording
+## Live2D Editor 動畫錄製
 
-You can also use this to send tracking data to the Live2D Cubism Editor when the animation window is active. That way, you can either record single frames or whole animations using VTube Studio tracking data.
+當動畫視窗處於作用中時，您也可以使用此功能將追蹤資料傳送至 Live2D Cubism Editor。如此一來，您便可以使用 VTube Studio 追蹤資料來錄製單格畫面或完整動畫。
 
-There are two buttons in the Live2D Cubism Editor animation window. When VTube Studio isn't connected, these buttons are grayed out and cannot be pressed. When VTube Studio is connected, you can **press and hold** these buttons to receive tracking data from it.
+Live2D Cubism Editor 動畫視窗中有兩個按鈕。當 VTube Studio 未連線時，這些按鈕呈灰色且無法按下。當 VTube Studio 連線成功時，您可以**按住不放**這些按鈕以接收來自 VTS 的追蹤資料。
 
-* **Snapshot button:** Press and hold to set currently sent tracking data to currently selected animation frame. Data is sent to the currently selected frame as long as the button is held and will overwrite its parameter values.
-* **Record button:** Press and hold to record tracking data. Time in the animation window will progress and frames will be recorded as long as the button is held.
+* **快照按鈕（Snapshot）：** 按住不放可將目前傳送的追蹤資料套用至目前選取的動畫影格。只要按住按鈕，資料就會持續傳送至目前選取的影格並覆蓋其參數值。
+* **錄製按鈕（Record）：** 按住不放可錄製追蹤資料。只要按住按鈕，動畫視窗中的時間便會前進並錄製各影格資料。
 
-There are a few important points to remember when using this:
+使用此功能時，請記住以下幾個重點：
 
-* You always have to select the model you want to send data to in the animation timeline. It also works when multiple models are loaded in the timeline as long as one of them is selected. Obviously you should have the matching model loaded in VTube Studio so the sent/received parameters match.
-* Your animation in the Live2D Cubism Editor animation window has a certain FPS set, for example 60. VTube Studio will always send data at its current app FPS. That means there might be a slight FPS mismatch between the two, even if you set them to the same target FPS. In some cases, this can lead to missed frames where no data was received in the Editor for the animation. That's not really a problem since it will just interpolate between frames and the animation will still be perfectly smooth. However, this can cause issues when recording over existing animation data since the newly received animation data will ONLY fill in those "missing frames", leading to broken combined data. For this reason, it is not recommended to record over existing animation data. Instead, delete existing data in the timeline first before starting a new recording.
+* 您必須始終在動畫時間軸中選取要傳送資料的目的模型。當時間軸中載入多個模型時，只要選取了其中一個模型，此功能亦可正常運作。顯然地，您在 VTube Studio 中應該載入相應的模型，以使傳送／接收的參數彼此吻合。
+* 您在 Live2D Cubism Editor 動畫視窗中的動畫具有設定的 FPS（例如 60 FPS）。VTube Studio 則始終以其目前的應用程式 FPS 傳送資料。這意味著兩者之間可能存在些微的 FPS 不一致，即使您將兩者設定為相同的目標 FPS 也是如此。在某些情況下，這可能會導致動畫在 Editor 中漏掉某些未接收到資料的影格。這通常不成問題，因為它只會在影格之間進行補插值，動畫依然能維持極佳的流暢度。但是，在現有動畫資料上進行覆寫錄製時可能會引發問題，因為新接收到的動畫資料只會填補那些「遺漏的影格」，導致混合後的資料損壞。因此，不建議在現有動畫資料上直接覆寫錄製。相反地，在開始新的錄製前，請先清除時間軸上的現有資料。
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/live2d_api_editor_vts_anim.png]]
 
-## Hotkeys
+## 快速鍵
 
-When working on a model in Live2D Cubism, you might want to start/stop sending parameters from VTS into the Editor on the fly.
+在 Live2D Cubism 中製作模型時，您可能希望即時啟動／停止將參數從 VTS 傳送至 Editor。
 
-To do that, you can set up a hotkey in VTube Studio to toggle sending parameter data on/off. The hotkey type is called `"Live2D Editor API param sync"`.
+若要這樣做，您可以在 VTube Studio 中設定一個快速鍵來切換參數資料傳送的開關。該快速鍵類型稱為 `"Live2D Editor API param sync"`。
 
-## Performance
+## 效能
 
-VTube Studio will send all parameter values into the Live2D Cubism Editor every frame. For big models that run at low FPS in the Live2D Cubism Editor, this could freeze the editor entirely.
+VTube Studio 會在每幀將所有參數數值傳送到 Live2D Cubism Editor。對於在 Live2D Cubism Editor 中以低 FPS 執行的龐大模型，這可能會導致編輯器完全凍結。
 
-If that is the case for your model, it's recommended to only use the parameter sync functionality when the physics window is active in Live2D Cubism since the physics window usually runs smoothly.
+如果您的模型出現這種情況，建議僅在 Live2D Cubism 中的物理演算視窗處於作用中狀態時才使用參數同步功能，因為物理視窗通常能順暢執行。
 
-To make sure VTube Studio only sends parameter data when the physics window is active, activate the `"Physics window only"` toggle.
+若要確保 VTube Studio 僅在物理視窗處於作用中時傳送參數資料，請啟用「僅物理視窗」（Physics window only）切換開關。

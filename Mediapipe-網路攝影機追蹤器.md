@@ -1,9 +1,8 @@
-
 <br/>
 
-In addition to tracking using OpenSeeFace and the [NVIDIA RTX 網路攝影機追蹤器](https://github.com/rubujo/VTubeStudio/wiki/NVIDIA-網路攝影機追蹤器), VTube Studio now supports high-quality webcam tracking using the new **Google Mediapipe 網路攝影機追蹤器**. The quality is roughly comparable to the NVIDIA tracker but no special hardware is required.
+除了使用 OpenSeeFace 和 [NVIDIA RTX 網路攝影機追蹤器](https://github.com/rubujo/VTubeStudio/wiki/NVIDIA-網路攝影機追蹤器)進行追蹤之外，VTube Studio 現在還支援使用全新的 **Google Mediapipe 網路攝影機追蹤器**進行高品質的網路攝影機追蹤。其品質大致可與 NVIDIA 追蹤器媲美，且不需要任何特殊的硬體設備。
 
-It is directly included in VTube Studio (Windows only for now), no DLC or download needed.
+它直接內建於 VTube Studio 中（目前僅限 Windows），無需額外下載 DLC。
 
 <br/>
 
@@ -11,50 +10,50 @@ It is directly included in VTube Studio (Windows only for now), no DLC or downlo
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/mediapipe_face_example_A.gif" width="800" />
+<img src="https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/mediapipe_face_example_A.gif" width="800" /> 
 
-# How do I get the tracker?
+# 如何取得追蹤器？
 
-The Google Mediapipe tracker is only available for Windows, but unlike the NVIDIA tracker, no special GPU is required. The tracker is directly included in VTube Studio, no further download or DLC needed.
+Google Mediapipe 追蹤器目前僅適用於 Windows，但與 NVIDIA 追蹤器不同的是，它不需要特定的顯示卡。該追蹤器直接內建於 VTube Studio，無需額外下載或安裝 DLC。
 
-# How to use this?
+# 如何使用？
 
-The Google Mediapipe tracker can be started just like the regular OpenSeeFace webcam tracker.
+Google Mediapipe 追蹤器的啟動方式與一般的 OpenSeeFace 網路攝影機追蹤器完全相同。
 
-Just select **"[Google] Mediapipe Tracker"** after clicking the **"Tracking Quality"** button. This will only be available on Windows.
+只需按一下**「追蹤品質」**按鈕後選取 **"[Google] Mediapipe Tracker"** 即可。此選項僅在 Windows 上提供。
 
-After starting the tracker for the first time, make sure to calibrate at least once while making a neutral face and looking straight at the screen. VTube Studio remembers the calibration data so you don't have to do that every time you start the tracker or restart VTube Studio.
+首次啟動追蹤器後，請務必在做出自然中立表情並直視螢幕的同時，至少校準一次。VTube Studio 會記住校準資料，因此您不必在每次啟動追蹤器或重新啟動 VTube Studio 時都重新校準。
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/mediapipe_ui_explanation.png]]
 
-# FAQ
+# 常見問答
 
-## How does this compare to NVIDIA/iPhone/iPad tracking?
+## 與 NVIDIA／iPhone／iPad 追蹤相比效果如何？
 
-In terms of tracking quality, I would say it is pretty good but not quite as good as the NVIDIA tracking. With further updates, it could definitely get as good, if not better. I will also look into bringing this to the Android version of VTube Studio.
+在追蹤品質方面，我認為它相當不錯，但仍不及 NVIDIA 追蹤。隨著後續更新，它絕對有可能達到相同甚至更好的水準。我也會研議將其引進至 VTube Studio 的 Android 版本。
 
-Mouth-tracking is pretty accurate and so is eye-tracking. Blink-tracking works well. Wink-tracking is fine too, but as always, depending on your eye shape/size it may work better or worse. You'll just have to try it out and see for yourself.
+嘴部追蹤相當精確，眼部追蹤也是如此。眨眼追蹤運作良好。單眼閉眼（眨眼）追蹤也不錯，但一如往常，根據眼睛的形狀／大小，效果可能有所不同。您可以自行嘗試並親身體驗。
 
-The face rotation range of the Google Mediapipe tracker is a bit more restrictive than most other trackers. If you look too much down or left/right, it may lose tracking.
+Google Mediapipe 追蹤器的臉部旋轉角度範圍比大多數其他追蹤器更為受限。如果您向下看或向左／向右轉得太過頭，可能會失去追蹤。
 
-It supports the same parameters you have with iOS tracking, including **"Mouth X"** and **individual brow tracking**, but it **DOES NOT** currently support **cheek puff** and **tongue-tracking**. The tracker is in active development, so it is likely that those will be added eventually.
+它支援與 iOS 追蹤相同的參數，包括 **"Mouth X"** 與**單獨眉毛追蹤**，但目前**不支援鼓頰**（cheek puff）與**舌頭追蹤**。該追蹤器仍在積極開發中，因此未來有可能會加入這些功能。
 
-## What CPU/GPU usage can I expect?
+## 可以預期怎樣的 CPU／GPU 使用率？
 
-It should be comparable to the OpenSeeFace webcam tracking in terms of CPU/GPU usage.
+在 CPU／GPU 使用率方面，它應該與 OpenSeeFace 網路攝影機追蹤相當。
 
-## What about hand tracking?
+## 手部追蹤呢？
 
-Hand tracking is supported when using the Google Mediapipe tracker.
+使用 Google Mediapipe 追蹤器時支援手部追蹤。
 
-## Does this work with glasses?
+## 戴眼鏡能正常使用嗎？
 
-I've tried it with glasses and the eye-tracking and wink-tracking seems to work fairly well. Of course, it depends on the webcam placement and lighting too.
+我戴著眼鏡測試過，眼部追蹤與眨眼追蹤看起來效果相當不錯。當然，這也取決於網路攝影機的擺放位置與光線明暗。
 
-## Is the normal webcam tracking (OpenSeeFace) still available?
+## 一般的網路攝影機追蹤（OpenSeeFace）仍然可用嗎？
 
-Of course! It is available and will always stay available as the main webcam tracker. This is just another option you can try out.
+當然！它依然可用，並將始終保留為主要的網路攝影機追蹤器。這只是您可以嘗試的另一個選擇。
 
-## Can I use my existing models or do I need to change anything?
+## 我可以使用既有的模型嗎？還是需要進行任何修改？
 
-Parameter ranges/setups will be as close to iOS tracking as I can get them, so all your existing models should work without any changes (except cheek-puff and tongue-tracking since they are not available with this tracker for now).
+參數範圍／配置設定將盡可能接近 iOS 追蹤，因此您現有的所有模型都應該無需任何修改即可直接使用（鼓頰與舌頭追蹤除外，因為此追蹤器目前尚未提供這些功能）。

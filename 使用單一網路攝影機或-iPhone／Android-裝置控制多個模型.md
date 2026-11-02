@@ -1,8 +1,8 @@
-## Preparation
+## 準備工作
 
-You can use one webcam or iPhone/Android device to control multiple VTube Studio instances.
+您可以使用單一網路攝影機或 iPhone／Android 裝置來控制多個 VTube Studio 執行個體。
 
-To do that, you first have to start VTube Studio multiple times. You can do that using this button:
+若要這樣做，您首先必須啟動多次 VTube Studio。您可以按一下此按鈕來執行：
 
 <br/>
 <p align="center">
@@ -10,19 +10,19 @@ To do that, you first have to start VTube Studio multiple times. You can do that
 </p>
 <br/>
 
-Alternatively, use the `start_without_steam.bat` file next to the main VTube Studio `.exe` file, see ["不使用 Steam 啟動 VTube Studio"](https://github.com/rubujo/VTubeStudio/wiki/不使用-Steam-啟動). Now you have VTube Studio running multiple times.
+或者，使用主 VTube Studio `.exe` 檔案旁的 `start_without_steam.bat` 檔案，請參閱[「不使用 Steam 啟動 VTube Studio」](https://github.com/rubujo/VTubeStudio/wiki/不使用-Steam-啟動)。現在您已經有多個 VTube Studio 同時執行中。
 
-## Using one webcam to control multiple VTube Studio Instances
+## 使用單一網路攝影機控制多個 VTube Studio 執行個體
 
-You can just select the same webcam multiple times in VTube Studio. The tracking will only be executed once, so there is no performance overhead when using the same webcam for multiple models.
+您只需在各個 VTube Studio 視窗中多次選取同一個網路攝影機即可。追蹤運算僅會執行一次，因此在多個模型中使用同一個網路攝影機不會帶來額外的效能負擔。
 
-## Using one iPhone or Android device to control multiple VTube Studio Instances
+## 使用單一 iPhone 或 Android 裝置控制多個 VTube Studio 執行個體
 
-### When using iPhone/Android network tracking
+### 使用 iPhone／Android 網路追蹤時
 
-**注意：** When using USB instead of a network connection, scroll down to **"When using an iPhone USB connection"**.
+**注意：** 如果使用 USB 而非網路連線，請向下滾動至**「使用 iPhone USB 連線時」**。
 
-Let's assume you've started 5 VTS instances. When starting the network server twice on the same port, VTube Studio will automatically choose the next available port and start it there instead. This will be indicated by a strike through the original port number.
+假設您啟動了 5 個 VTS 執行個體。當在同一個連接埠上重複啟動網路伺服器時，VTube Studio 會自動選擇下一個可用的連接埠並在那裡啟動。原本的連接埠號碼將會被劃上刪除線來表示。
 
 <br/>
 <p align="center">
@@ -30,17 +30,17 @@ Let's assume you've started 5 VTS instances. When starting the network server tw
 </p>
 <br/>
 
-The 5 instances run on the following ports:
+這 5 個執行個體將在以下連接埠上執行：
 
-* **(A)** "VTube Studio" - Port 25565
-* **(B)** "VTube Studio Window 2" - Port 25566
-* **(C)** "VTube Studio Window 3" - Port 25567
-* **(D)** "VTube Studio Window 4" - Port 25568
-* **(E)** "VTube Studio Window 5" - Port 25569
+* **(A)** "VTube Studio" - 連接埠 25565
+* **(B)** "VTube Studio Window 2" - 連接埠 25566
+* **(C)** "VTube Studio Window 3" - 連接埠 25567
+* **(D)** "VTube Studio Window 4" - 連接埠 25568
+* **(E)** "VTube Studio Window 5" - 連接埠 25569
 
-Note that all instances will have to have their network server turned on for this to work. You can now use your smartphone to connect to **any of those instances** by typing its port in the iOS app. Let's say you connect to instance **(B)** on port 25566. This instance then passes the tracking data on to the instance at `<own_port> - 1` and `<own_port> + 1`, so it passes the data UP and DOWN. The receiving instances then receive the data and pass it on, building a chain in both directions. If the chain is broken by having no VTube Studio instance running at one port, the data won't be passed on further than that.
+請注意，所有執行個體都必須開啟其網路伺服器才能正常運作。您現在可以使用智慧型手機在 iOS／Android App 中輸入其連接埠，連線至**上述任何一個執行個體**。假設您連線至連接埠 25566 的執行個體 **(B)**。該執行個體接著會將追蹤資料傳遞給 `<自身連接埠> - 1` 與 `<自身連接埠> + 1` 的執行個體，也就是向上與向下雙向傳遞資料。接收資料的執行個體會進一步接收資料並繼續傳遞，在兩個方向上建立起資料鏈。如果鏈結因某個連接埠沒有執行 VTube Studio 執行個體而中斷，資料將不會繼續往後傳遞。
 
-This also means that if you want to use **two smartphones** to control **two different VTube Studio instances on the same PC**, the instances have to run at least 2 port numbers apart, otherwise the instances will try to send each other data.
+這也意味著，如果您希望使用**兩支智慧型手機**在**同一台電腦上分別控制兩個不同的 VTube Studio 執行個體**，這兩個執行個體的連接埠號碼必須相隔至少 2 個連接埠，否則它們會嘗試互相傳送資料。
 
 <br/>
 <p align="center">
@@ -48,17 +48,17 @@ This also means that if you want to use **two smartphones** to control **two dif
 </p>
 <br/>
 
-### When using an iPhone USB connection
+### 使用 iPhone USB 連線時
 
-This works a bit differently. **One instance receives the data via USB** and passes it on to **one other instance**. Let's assume we have the following 5 instances running:
+其運作方式有些許不同。**由一個執行個體透過 USB 接收資料**，並傳遞給**另一個執行個體**。假設我們有以下 5 個執行個體正在執行：
 
-* **(A)** "VTube Studio" - USB Server active, Network server turned off but port **25565** selected.
-* **(B)** "VTube Studio Window 2" - Port **25565**
-* **(C)** "VTube Studio Window 3" - Port 25566
-* **(D)** "VTube Studio Window 4" - Port 25567
-* **(E)** "VTube Studio Window 5" - Port 25568
+* **(A)** "VTube Studio" - USB 伺服器已啟用，網路伺服器關閉，但選取了連接埠 **25565**。
+* **(B)** "VTube Studio Window 2" - 連接埠 **25565**
+* **(C)** "VTube Studio Window 3" - 連接埠 25566
+* **(D)** "VTube Studio Window 4" - 連接埠 25567
+* **(E)** "VTube Studio Window 5" - 連接埠 25568
 
-Note that both instances **(A)** and **(B)** have the same port selected for the network server. This works because instance **(A)** has USB active, meaning it can't have the network server active at the same time. Instance **(A)** receives the data via USB and passes it on to the port set in its (deactivated) network server. Instance **(B)** is running at that port and will receive the data and then pass it on DOWN and UP again, so to ports 25564 (nothing running there) and port 25566 (instance **(C)**). From there, the chain is continued normally.
+請注意，執行個體 **(A)** 與 **(B)** 的網路伺服器選取了相同的連接埠。這之所以可行，是因為執行個體 **(A)** 啟用了 USB，這意味著其網路伺服器無法同時處於活動狀態。執行個體 **(A)** 透過 USB 接收資料，並將其轉發至其（已停用的）網路伺服器所設定的連接埠。正在該連接埠上執行的執行個體 **(B)** 將接收該資料，然後再次向下和向上傳遞，即傳送至連接埠 25564（該處沒有執行任何程式）與連接埠 25566（執行個體 **(C)**）。資料鏈從該處開始正常延續。
 
 <br/>
 <p align="center">

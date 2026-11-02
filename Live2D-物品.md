@@ -1,141 +1,139 @@
-**注意：** This page uses the words _"item"_, _"asset"_ and _"prop"_. They refer to the same thing.
+**注意：**本頁面中所使用的*「物品」*、*「素材」*與*「道具」*皆指同一個概念。
 
-For information about items/assets/props in _VTube Studio_ in general, check out [this other page](https://github.com/rubujo/VTubeStudio/wiki/物品系統).
+關於 VTube Studio 中整體物品與素材系統的基本功能，請參閱[此頁面](https://github.com/rubujo/VTubeStudio/wiki/物品系統)。
 
-## What are Live2D Items?
+## 什麼是 Live2D 物品？
 
-In addition to [normal PNG, JPG and animated assets](https://github.com/rubujo/VTubeStudio/wiki/物品系統) (GIF, etc.), VTube Studio now supports adding Live2D-props into the scene. You can also attach them to your model. With this, you can create props that react to face-tracking, have physics and can even have their own hotkeys to trigger expressions and animations in the prop Live2D models.
+除了[一般的 PNG、JPG 與動態逐格素材](https://github.com/rubujo/VTubeStudio/wiki/物品系統)（GIF 等）之外，VTube Studio 還支援將完整的 Live2D 模型作為道具匯入至場景中。您亦可將它們吸附釘選在主要模型身上。藉由此功能，您可以製作出能即時跟隨臉部追蹤動態反應、具備物理搖晃效果，甚至擁有專屬快速鍵可觸發表情與動畫的智慧型 Live2D 配件道具！
 
-You could for example have animated hats, guns that aim depending on your face angle and shoot when you click with your mouse or glasses that properly rotate with your head. Live2D props also support physics.
+例如：會呼吸擺動的動態帽子、能隨著您的臉部朝向瞄準並在點擊滑鼠時開火的槍枝，或是能隨著頭部立體轉動的精準眼鏡。Live2D 道具亦完全支援物理重力運算。
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/pudding_head_gif.gif" />
 </p>
 
-When set up correctly, their physics setup will also react when they're attached to your model and your model moves them.
+在正確設定下，當它們被吸附在主模型上且主模型移動時，配件身上的物理飄動效果亦會隨之產生逼真的擺動反饋。
 
-## How do I load/use Live2D Items?
+## 如何載入與使用 Live2D 物品？
 
-You load them like regular items. You can also filter the item list to only show Live2D items (see image below). Options like **"flip"** and **"item order"** are available for Live2D items as well.
+載入方式就如同載入一般物品一樣。您亦可在物品清單中透過篩選功能設定僅顯示 Live2D 物品（如下圖所示）。「水平翻轉」與「圖層順序」等設定亦完全相容於 Live2D 物品。
 
-[Just like normal items](https://github.com/rubujo/VTubeStudio/wiki/物品系統), Live2D items are read from the "Items" folder. Any folder in the "Items" folder that contains a **valid VTube Studio model** will be considered a Live2D item, so you can copy any model you want in there and it show up in the items list.
+[如同一般物品](https://github.com/rubujo/VTubeStudio/wiki/物品系統)，Live2D 物品也是從 `Items` 資料夾讀取。只要 `Items` 資料夾中的任何子資料夾包含**有效的 VTube Studio 模型檔案**，系統就會自動將其識別為 Live2D 物品，因此您可以將任何喜歡的模型複製進該資料夾，它就會出現在物品清單中。
 
-When you flip a Live2D item, its X/Z axes will be inverted. That way, items like animal ears can easily be loaded into the scene twice, with one of them flipped, and they will rotate correctly.
+當您水平翻轉 Live2D 物品時，其 X 軸與 Z 軸動態會自動產生鏡像反轉。這樣一來，例如獸耳等左右對稱的配件，只需在場景中載入兩次並將其中一隻水平翻轉，兩隻耳朵就能以正確的對稱角度隨頭部轉動。
 
-To flip an item that's been loaded into the scene already, you can **[CTRL] + Click** it.
+若要快速翻轉已載入至場景中的物品，可按住 **Ctrl 並點擊該物品**。
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/live2d_items_select.png]]
 
-## How can I configure/fine-tune my Live2D Items? For example, the head rotation range (X/Y-angle) doesn't fit my model. What do I do?
+## 如何配置與微調 Live2D 物品？（例如頭部旋轉角度 X／Y 軸不契合我的模型）
 
-Sometimes, items were made with models in mind that rotate more/less than your own model in the X/Y head direction. This can be important for assets like glasses.
+有時特定配件道具在最初製作時，預設的頭部 X／Y 旋轉幅度可能大於或小於您自己的主模型。這對於眼鏡或面具等需要精準貼合臉部的配件格外重要。
 
-This can easily be fixed by selecting the item you want to configure and pressing the **"Configure/Finetune Live2D Item"**. From there, you can set multipliers for the "ParamAngleX/Y/Z" Live2D output parameters the Live2D item model uses. You can also finetune the smoothing values used by the respective parameters of the Live2D item here.
+要解決此問題非常簡單：選取您想調整的物品，點擊**「設定／微調 Live2D 物品」**。在此介面中，您可以為該 Live2D 物品模型所使用的「ParamAngleX/Y/Z」Live2D 輸出參數分別指定乘數倍率。您亦可在此微調各對應參數的平滑度數值。
 
-The **"Return to default when not pinned"** option will make the item return the "ParamAngleX/Y/Z"  parameter values to their default when the item is not pinned. That way, you could for example prevent glasses from rotating/deforming when they're not actually pinned to your model.
+開啟**「在未被釘選時回到預設值」**選項，會讓該物品在未吸附於模型身上時將「ParamAngleX/Y/Z」參數數值還原為預設水平基準。例如能避免眼鏡在被拔下丟在一旁時依然跟著實況主轉頭而歪曲變形。
 
-If you activate **"Use normal hotkey triggers"**, the normal key combinations set to trigger hotkeys in the item's VTS model can be used to actually trigger the hotkeys when the item is loaded.
+若開啟**「使用一般的快速鍵觸發器」**，在該物品模型內部配置的鍵盤快速鍵組合，在該物品載入期間即可直接透過實體鍵盤觸發執行。
 
-Finally, you can adjust the **"Dragging Physics"**. Dragging physics will push the physics inputs left/right when the item is being dragged or is moving because it is attached to the main model.
+最後，您還可以調整**「拖曳物理效果」**。拖曳物理會在手動拖曳該物品，或是該物品隨主模型位移運動時，將物理輸入推向左／右側，產生生動的慣性甩動效果。
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/configure_item_live2d.png]]
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/live2d_items_adjust_params_with_button.png]]
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/hint_top.png]]
-[[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/bunny_point.png|alt="重要要點！"|height=59px|width=189px]]<br/>
-Dragging physics can also be used for normal VTube Studio models. You can set that up in their physics settings tab.
+[[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/bunny_point.png|alt="重要重點！！"|height=59px|width=189px]]<br/>
+拖曳物理同樣適用於一般的 VTube Studio 主要模型，您可以在模型的物理設定分頁中進行配置。
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/hint_bottom.png]]
 
-## How do I trigger Hotkeys in my Live2D Items?
+## 如何觸發 Live2D 物品內的快速鍵？
 
-### Option A: _Using normal hotkeys_
+### 選項 A：*使用一般實體鍵盤快速鍵*
 
-If you have activated **"Use normal hotkey triggers"** for the Live2D item, you can use the normal keyboard trigger keys set up in the VTube Studio model of the item to trigger them, as long as they are related to expressions or animations.
+若您為該 Live2D 物品開啟了**「使用一般快速鍵觸發」**，只要快速鍵屬於表情或動畫類型，您就能直接透過該物品模型當初配置的鍵盤按鍵進行觸發。
 
-### Option B: _Using "Item Actions" set up in your main model_
+### 選項 B：*透過主模型的「物品動作」快速鍵觸發*
 
-You can trigger hotkeys that have been set up in the Live2D item via hotkeys of your main model. Only hotkeys that meet the following requirements can be triggered this way:
+您可以直接透過主模型身上的快速鍵，連動觸發 Live2D 物品中設定的快速鍵。只有滿足以下條件的物品快速鍵才能透過此方式跨模型觸發：
 
-1. Hotkey must be of type **"Expression"**, **"Remove Expressions"** or **"Animation (idle/normal)"**
-2. Hotkey must have a name set. The name cannot be empty.
+1. 快速鍵類型必須為**「表情」**、**「移除所有表情」**或**「動畫（待機／單次）」**。
+2. 該快速鍵必須具備有名稱，不可為空白。
 
-You can set up a hotkey in your model of type **"Live2D Item Action"**:
+在您的主要模型中建立一個類型為**「Live2D 物品動作」**的快速鍵：
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/live2d_items_action_hotkey_1.png]]
 
-When you set up a hotkey of that type, it will show you a list of all hotkeys in all your Live2D items. So when you trigger that hotkey, it will trigger the selected hotkey in the selected item (but only if it is loaded).
+建立此類型的快速鍵時，下拉選單會列出您所有 Live2D 物品中的全部有效快速鍵。因此當您按下該快速鍵時，就會自動觸發指定物品中的特定快速鍵（前提是該物品當前已被載入至場景中）。
 
-If you have multiple instances loaded of the same Live2D item, this will trigger the hotkey in all of them.
+如果您在場景中同時載入了多個相同的 Live2D 物品執行個體，此操作會一次同時觸發所有同款物品的該快速鍵。
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/hint_top.png]]
-[[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/bunny_point.png|alt="重要要點！"|height=59px|width=189px]]<br/>
-Like normal items, Live2D items can be loaded/unloaded via **"Item Scene" hotkeys**.
+[[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/bunny_point.png|alt="重要重點！！"|height=59px|width=189px]]<br/>
+如同一般物品，Live2D 物品亦可透過**「物品場景」快速鍵**進行批次載入與卸載。
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/hint_bottom.png]]
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/live2d_items_action_hotkey_2.png]]
 
-Alternatively, you can also select the options **"Hotkey 1/2/3/4 of last clicked Live2D Item"**. Using this hotkey lets you trigger the X-th (supported) hotkey in the last clicked loaded/clicked Live2D item.
+或者，您也可以選擇**「最後點選的 Live2D 物品的快速鍵 1／2／3／4」**。使用此快速鍵能動態觸發畫面上最後被點擊選取之 Live2D 物品的第 N 個快速鍵。
 
-## Can I change the color of some parts of the Live2D Items (for example skin color)?
+## 我可以更改 Live2D 物品部分元件的顏色嗎？（例如膚色調整）
 
-**IMPORTANT:** Many artists do not want their art to be modified and it can be considered rude to do so. If you re-color parts of your model and you didn't draw it yourself, please make sure you have the permission of your artist.
+**重要提醒：**許多繪師並不希望自己的畫作被擅自更改，擅自改色可能會被視為不禮貌。如果您想為模型或配件進行重新著色且該素材並非由您親自繪製，請務必先取得原繪師的明確許可。
 
-For some items, you may want to change the colors of certain parts. For example, you could change the skin color of assets that contain hands to match the skin color of your model. Other uses include re-coloring drinks, glasses and much more.
+針對特定配件素材，您可能希望更改特定部件的色彩。例如調整手部持物配件的膚色以完美匹配您自己模型的膚色，或是調整飲品顏色、眼鏡框顏色等。
 
-To that, load the Live2D item you want to re-color using the **"Configure/Finetune Live2D Item"** button. After pressing **"Save"**, you will see this prompt:
+若要進行重新著色，請點擊**「設定／微調 Live2D 物品」**按鈕開啟該物品。按下**「儲存」**後，畫面上會彈出以下提示對話框：
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/live2d_item_recolor_yes_no.png]]
 
-From there, you can now configure a "multiply" and "screen" color per ArtMesh. When applying these settings, they will be saved into your model file so whenever you next load that item, it will have your color settings applied (including when you load the Live2D Item via Item Hotkeys).
+在此介面中，您可以針對個別 ArtMesh 圖層指定「色彩增值（Multiply）」與「濾色（Screen）」疊加色。套用後這些色彩組態會直接儲存至該物品的模型檔案中，下次載入該物品時（包含透過物品場景快速鍵召喚時）就會自動套用您自訂的色彩。
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/hint_top.png]]
-[[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/bunny_point.png|alt="重要要點！"|height=59px|width=189px]]<br/>
-Setting "Screen" and "Multiply" overlays via normal Live2D parameters (_Live2D Cubism 4.2_ and up) will no longer work for the ArtMeshes you re-color using this menu.
-
+[[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/bunny_point.png|alt="重要重點！！"|height=59px|width=189px]]<br/>
+對於在此選單中重新著色的 ArtMesh 圖層，原本由 Live2D 標準參數（Live2D Cubism 4.2 及以上）所控制的「濾色」與「色彩增值」功能將會被此自訂選單覆寫而失效。
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/hint_bottom.png]]
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/live2d_item_recolor.png]]
 
-You can also use **Hotkeys** to load these screen/multiply color presets for any model or Live2D item in the scene. To do that, prepare your model with the ArtMesh colors you want to register, then create a new hotkey of type **"ArtMesh Color Preset"**. Use the **"Record Settings"** button on the hotkey UI to record the current settings. This hotkey can then be used to load/unload that screen/multiply color preset.
+您亦可利用**快速鍵**為場景中的任何模型或 Live2D 物品切換載入這些色彩預設檔。設定方式為：先將模型調整好您想登記的 ArtMesh 色彩，接著建立一個類型為**「ArtMesh 色彩預設」**的新快速鍵，並點擊介面上的**「記錄設定」**儲存當前色彩。日後即可透過此快速鍵一鍵套用或卸載該色彩預設檔。
 
-You can also create a hotkey of that type with empty settings to create a hotkey that removes the currently loaded color preset for that model.
+您也可以建立一個配置為空白設定的此類型快速鍵，作為一鍵清除該模型當前色彩預設檔的重設開關。
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/live2d_item_recolor_hotkey.png]]
 
-## How do I make my own Live2D Items?
+## 如何製作我自己的 Live2D 物品？
 
-Live2D items are essentially just normal VTube Studio models.
+Live2D 物品本質上就是標準的 VTube Studio 模型！
 
-First, load the VTube Studio model you want to set up as Live2D item. Then do all the normal setup that you would normally do for a VTube Studio model. When you're happy with how it looks, open the item  menu and select the **"Load current model as Live2D Item"** option.
+首先，以正常方式載入您想作為 Live2D 物品的模型，並按照一般 VTS 模型的標準流程配置好所有參數對應與物理。當調整滿意後，開啟物品選單並點選**「將當前模型載入為 Live2D 物品（Load current model as Live2D Item）」**。
 
-All this does is, it copies the currently loaded model's folder into the **"Items"** folder and loads it as Live2D item. You can then load another model and attach your new Live2D item to it.
+此操作會直接將該模型資料夾複製一份至 `Items` 資料夾中，並立即將其作為 Live2D 物品載入。隨後您便能重新載入您的主要人物模型，並將剛剛製作的全新 Live2D 物品吸附在身上。
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/live2d_items_select.png]]
 
-There are no limits to what a Live2D item can be, so you could even load fully modeled Live2D models or use this to load multiple instances of your main Live2D model. However, loading multiple big/complex models will definitely freeze the app for a couple seconds when loading and having many big models active in the scene may not work well unless you have a strong CPU.
+Live2D 物品沒有任何類型限制，您甚至可以載入一尊完全體的人物模型，或藉此在同一個畫面中多開多個自己的人物模型分身。但請注意：同時載入多個巨大且複雜的模型在載入瞬間會讓畫面短暫凍結數秒，且若沒有高階 CPU 支撐，場景中同時運行多個大模型可能會導致顯著掉幀。
 
-Generally, it's recommended to only use simple Live2D models as Live2D items, such as glasses, drinks, ears, etc.
+一般而言，強烈建議僅將結構輕巧的 Live2D 模型作為物品使用，例如眼鏡、杯子飲品、獸耳、翅膀等配件。
 
-Specifically, it is recommended to not use Live2D texture map resolutions higher than 1024 or 2048 for your Live2D items to ensure a smooth experience.
+特別建議將 Live2D 物品的貼圖圖集解析度控制在 1024 或 2048 以內，以確保流暢無比的操作體驗。
 
-## I want to drag my Live2D Items but it's hard because I have to click exactly on the model
+## 想要拖曳 Live2D 物品但很難點選，因為必須精確點在模型實體上
 
-This can happen for assets like glasses. You may want to drag them in the center, but there is no ArtMesh in the center of the glasses: the model is invisible there. Because of that, VTube Studio can only drag the model when you click on the lenses of the glasses.
+這常發生在眼鏡等空心部件素材上。您可能想點擊眼鏡正中間進行拖曳，但眼鏡正中央並沒有任何 ArtMesh 圖層（該處完全透明）。因此 VTube Studio 只能在您精確點擊鏡框或鏡片時才能拖曳它。
 
-A simple fix is to add a **"hitbox"** ArtMesh to the Live2D model. That's an ArtMesh which is invisible and only used for click detection.
+解決此問題的簡單訣竅，是在 Live2D 模型中新增一個專門用於**「點擊碰撞判定（Hitbox）」**的 ArtMesh 圖層。這是一個完全透明不可見、純粹用於滑鼠點擊偵測的專用網格。
 
-To create one, choose _"Modeling"_ => _"ArtMesh"_ => _"Create ArtMesh for collision detection"_. You may then edit the created transparent ArtMesh into any shape you want. You can also create multiple **"hitbox"** ArtMeshes. Just make sure they are properly placed on the texture map when exporting the model from Live2D Cubism.
+在 Live2D Cubism Editor 中，依序點選 *「建模」* => *「圖形網格（ArtMesh）」* => *「建立碰撞判定網格」*。接著可將生成的透明網格自由調整為您想要的形狀與覆蓋範圍。您也可以建立多個 Hitbox 網格。從 Live2D Cubism 匯出時，請確認這些網格已妥善配置在貼圖圖集上。
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/artmesh_coll_1.png]]
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/artmesh_coll_2.png]]
 
-## VTube Studio says my models are using too many masks. What do I do?
+## VTube Studio 提示模型使用了過多遮罩，該怎麼辦？
 
-Live2D has certain limits for clipping masks. By default, 64 masks are allowed for all loaded models combined. This number can be increased by using the "Live2D Mask Config" in VTube Studio.
+Live2D 對剪裁遮罩有原生數量上限。預設情況下，所有已載入模型累計最多允許 64 個遮罩。此上限可在 VTube Studio 的「Live2D 遮罩設定」中進行擴充。
 
-If you increase the number of masks, make sure the resolution per mask is high enough, otherwise some bigger masks may have blurred outlines. The setting **"256 masks with 512x512 pixels per mask"** is recommended.
-
+若您調高遮罩數量上限，請確認每個遮罩的解析度足夠高，否則部分較大的遮罩邊緣可能會出現模糊毛邊。官方推薦的平衡設定為**「256 個遮罩，每個遮罩 512x512 像素」**。
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/live2d_model_mask_config.png]]

@@ -1,22 +1,20 @@
-⚠️  **This is currently an unreleased/unannounced feature.** ⚠️ 
+# Web 物品 UUID 監聽程式範例
 
-<br />
+[**Web 物品**](https://github.com/rubujo/VTubeStudio/wiki/Web-物品)本質上是在瀏覽器中執行的網站，因此它們本身可以作為 VTS 外掛程式並直接與 VTube Studio 互動。若要與 VTS API（或至少與物品相關的 API 端點）進行互動，Web 物品需要知道自己在 VTS 內部用於識別身分的物品執行個體 UUID（Item Instance UUID）。
 
-[**Web Items**](https://github.com/DenchiSoft/VTubeStudio/wiki/Web-Items) are just websites running in a browser, so they themselves could be VTS plugins and interact with VTube Studio directly. To interact with the VTS API (or at least with the item-related endpoints), the Web Item will need to know its own item instance UUID used to identify it inside of VTS.
+關於 Web 物品的更多一般資訊，請參閱[此頁面](https://github.com/rubujo/VTubeStudio/wiki/Web-物品)。
 
-For more general information about Web Items, check [this page](https://github.com/DenchiSoft/VTubeStudio/wiki/Web-Items).
-
-To get that ID, you can use the following javascript. You have to send the message `vts_web_item_request_item_id` to VTube Studio like this:
+若要取得該 ID，您可以使用以下 JavaScript 程式碼。您必須向 VTube Studio 發送 `vts_web_item_request_item_id` 訊息：
 
 ```javascript
 window.vuplex.postMessage('vts_web_item_request_item_id');
 ```
 
-VTube Studio will then pass you the item UUID. You can use that ID to do stuff like move the item around, pin/unpin it, delete it (thus also closing the API connection since the browser process is shutting down) and more.
+VTube Studio 隨後會將物品 UUID 傳回給您。您可以使用該 ID 來執行諸如移動物品、釘選／取消釘選物品、刪除物品（因瀏覽器處理程序關閉而同時關閉 API 連線）等操作。
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/web_item_api_1.png|width=587px]]
+[[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/web_item_api_1.png|width=587px]]
 
-```javascript
+```html
 <!DOCTYPE html>
 <html lang="en">
    <head>
@@ -58,5 +56,4 @@ VTube Studio will then pass you the item UUID. You can use that ID to do stuff l
       </script>
    </body>
 </html>
-
 ```
