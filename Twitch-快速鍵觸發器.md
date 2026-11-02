@@ -1,14 +1,8 @@
 ## 一般說明
 
-
-
 **Twitch 快速鍵觸發器**讓您能夠輕鬆透過 Twitch 忠誠點數兌換、聊天室指令，或是新追隨者、贈送訂閱等即時事件，來直接觸發 VTube Studio 的各項快速鍵。
 
-
-
 以下是幾個您可以實現的應用範例：
-
-
 
 * 觀眾使用 Twitch 頻道忠誠點數兌換後，自動為您更換模型並維持 10 分鐘。
 
@@ -20,59 +14,31 @@
 
 * ……以及更多豐富有趣的玩法！
 
-
-
 若想了解更多關於 VTube Studio 整體 Twitch 功能的詳細資訊，請參閱[[Twitch-互動]]頁面。
-
-
 
 若要使用 Twitch 快速鍵觸發器，請確認 VTube Studio 已**成功連線至 Twitch 並已完成登入**，且已開啟該功能開關。
 
-
-
-*注意：*本功能還允許您在 VTube Studio 的記錄檔中記錄所有 Twitch 聊天內容與事件（如訂閱、追隨等）。此選項預設為關閉。如果您的直播聊天室訊息量非常大，請務必維持關閉，否則可能會對效能造成影響。
-
-
+**注意：** 本功能還允許您在 VTube Studio 的記錄檔中記錄所有 Twitch 聊天內容與事件（如訂閱、追隨等）。此選項預設為關閉。如果您的直播聊天室訊息量非常大，請務必維持關閉，否則可能會對效能造成影響。
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/twitch_hotkey_trigger_ex_feature.png]]
 
-
-
 ## 為您的快速鍵設定 Twitch 觸發器
-
-
 
 若要設定 Twitch 快速鍵觸發器，請點擊快速鍵名稱旁的 Twitch 圖示。尚未設定任何有效 Twitch 觸發器的快速鍵，該圖示會顯示為灰色。
 
-
-
 請注意，即便快速鍵設定了 Twitch 觸發器，原本設定的實體鍵盤組合鍵依然能正常運作並觸發該快速鍵。
-
-
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/twitch_hotkey_trigger_ex_1.png]]
 
-
-
 在此快速鍵的 Twitch 觸發器設定頁面中，您可以將其啟用／停用，並新增個別觸發條件。您可以為單一快速鍵設定多個觸發條件，例如讓同一個快速鍵同時被小奇點與贈送訂閱所觸發。
-
-
 
 右上角的「**測試**」按鈕可讓您立即模擬被設定之 Twitch 事件觸發的狀況。這會實際執行該快速鍵的功能並進入冷卻時間（若有設定的話）。唯一的例外是「**更換 VTS 模型**」快速鍵，因為在開啟此設定視窗期間，系統會禁止更換模型。
 
-
-
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/twitch_hotkey_trigger_ex_2.png]]
-
-
 
 ## 目前支援的 Twitch 觸發事件
 
-
-
 目前支援以下 Twitch 觸發器類型：
-
-
 
 * **贈送訂閱**
 
@@ -118,43 +84,23 @@
 
   * 當頻道進入廣告時間時觸發快速鍵。
 
-
-
 ## 快速鍵冷卻時間
-
-
 
 一般而言，若 Twitch 觸發事件被多次觸發，其行為就如同手動按了多次快速鍵一樣。例如「表情快速鍵」多次觸發會在開啟／關閉之間來回切換。
 
-
-
 但在許多實況情境下，更理想的做法是讓快速鍵被觸發開啟後，在固定的冷卻時間倒數結束時自動關閉。例如，觀眾兌換了一個能為模型戴上帽子的[物品場景](https://github.com/rubujo/VTubeStudio/wiki/物品場景以及物品快速鍵)，您希望帽子在 5 分鐘後自動被拿掉。
-
-
 
 您可以透過設定「冷卻時間」來達成這個效果。在冷卻時間進行期間，該快速鍵無法再次被其 Twitch 觸發器啟動。若希望在冷卻時間結束後自動恢復狀態，請開啟「冷卻結束後自動重設」開關。
 
-
-
 如果在冷卻期間您透過鍵盤手動觸發了該快速鍵，冷卻倒數與自動重設將會立即取消。此外，修改快速鍵設定或更換模型也會取消進行中的冷卻倒數。
-
-
 
 當您開啟 Twitch 觸發器設定視窗且該快速鍵正在冷卻中時，冷卻進度會顯示在設定視窗底部。您也可以點擊取消圖示（**X**）手動中斷冷卻。
 
-
-
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/twitch_hotkey_trigger_ex_3.png]]
-
-
 
 當您為「**更換 VTS 模型**」快速鍵設定了 Twitch 觸發器，並配置了帶有自動重設的冷卻時間時，右上角會跳出通知提示，允許您手動取消即將切換回前一個模型的預定操作。
 
-
-
 若您不希望顯示此提示通知視窗，可在該快速鍵的 Twitch 觸發器設定中開啟「**隱藏模型載入對話框**」。
-
-
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/hint_top.png]]
 
@@ -164,19 +110,11 @@
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/hint_bottom.png]]
 
-
-
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/twitch_hotkey_trigger_ex_4.png]]
-
-
 
 ## 自動重設
 
-
-
 您可以為任何類型的快速鍵設定冷卻時間，但僅有以下類型的快速鍵支援**冷卻結束後自動重設**：
-
-
 
 * **切換表情（.exp3）**
 
@@ -211,7 +149,5 @@
   * 冷卻時間結束後，將會自動重新載入先前的模型（即觸發此快速鍵前的原始模型）。
 
   * 若在冷卻期間手動更換模型，將取消預定的自動重設。
-
-
 
 此外，載入新模型時，系統會自動取消被卸載模型所有進行中的冷卻倒數與自動重設。其預定的自動重設會被立即執行，因此當下次再次載入該模型時，先前透過 Twitch 觸發的物品場景或表情不會持續殘留。

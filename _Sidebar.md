@@ -31,10 +31,10 @@ VTS 使用手冊
 - [[以系統管理員身分啟動]]
 - [[不使用-Steam-啟動]]
 - [[串流到-Mac／電腦]]
-- [VNet 多人連線概觀](https://github.com/rubujo/VTubeStudio/wiki/多人遊戲)
+- [VNet 多人連線概觀](https://github.com/rubujo/VTubeStudio/wiki/VNet-多人連線)
 - [Steam 工作坊](https://github.com/rubujo/VTubeStudio/wiki/Steam-工作坊)
 - [[拍攝／分享螢幕截圖]]
-- [[Live2D-Cubism-Editor-溝通]]
+- [[Live2D-Cubism-Editor-連線]]
 
 ### [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] 協助與疑難排解
 - [延遲問題疑難排解](https://github.com/rubujo/VTubeStudio/wiki/延遲故障排除)

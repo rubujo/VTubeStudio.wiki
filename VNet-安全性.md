@@ -1,26 +1,14 @@
 # VNet 有多安全？
 
-
-
 > :warning: 如果您是資安研究人員並發現了任何漏洞，請透過 **support at denchisoft dot com** 與我聯繫 ⚠️ 針對**負責任的私下通報**嚴重漏洞，我們特別提供最高可達 1,000 美元的漏洞賞金。更多資訊請參閱[漏洞賞金計畫頁面](https://github.com/rubujo/VTubeStudio/wiki/漏洞賞金計畫) ⚠️
-
-
 
 > :warning: 此文章亦有中文版：https://jiaoma.tw/2023/10/vnet-security/ ❤️ 感謝 **呆呆翰** 的翻譯！
 
-
-
 一般而言，如果您不信任其他聯動參與者，則不應使用此功能，因為他們可能會在聯動過程中利用專門工具從記憶體中提取並竊取您所分享的模型（僅限您載入的模型／物品）。這適用於 VNet 以及任何與其他參與者共用模型的聯動應用程式。聯動房間之外的其他人無法竊取您的模型。
-
-
 
 **VNet 只是您在聯動中可以使用的其中一種工具。** 在許多情況下，使用基於畫面分享的工具（如 [VDO.Ninja](https://vdo.ninja/)、[Discord](https://discord.com/)、[ping.gg](https://ping.gg/) 或 [MultiV](https://iv.gg/multiv/login)）會是更合適的選擇。
 
-
-
-有關 VNet 的一般資訊，請參閱「[多人遊戲](https://github.com/rubujo/VTubeStudio/wiki/多人遊戲)」頁面。
-
-
+有關 VNet 的一般資訊，請參閱「[多人遊戲](https://github.com/rubujo/VTubeStudio/wiki/VNet-多人連線)」頁面。
 
 **簡短版本：**
 
@@ -33,8 +21,6 @@
 * 切勿與不信任的人一起使用此功能。在這種情況下，請改用視訊串流聯動工具。
 
 * 開發者本人亦無法取得任何解密金鑰，因此無法解密聯動期間傳輸的任何檔案。開發者亦無法查看目前誰在聯動中，或查看任何 Steam ID。
-
-
 
 **更詳細的版本：**
 
@@ -58,10 +44,6 @@
 
 * 如果主持人的 VTube Studio 因某些原因當機，將無法再刪除伺服器上的檔案（因為隨機檔案名稱從未儲存在本機）。任何殘留在 VNet 伺服器上的檔案都會在 48 小時後（最長工作階段時間）被自動清除。
 
-
-
 **超級詳細版本：**
-
-
 
 連結：[「VNet 循序圖與安全性細節」](https://denchisoft.com/wp-content/uploads/2023/04/vnet_setup_v1.pdf)

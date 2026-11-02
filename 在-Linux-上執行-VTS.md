@@ -26,7 +26,7 @@
 
 `git` 用於下載 `OpenSeeFace`。同樣地，套件名稱可能會有所不同，某些套件可能您已經安裝過了。
 
-*注意：* 在 Ubuntu 24.04 上設定 Python 環境的等效指令如下：
+**注意：** 在 Ubuntu 24.04 上設定 Python 環境的等效指令如下：
 
 ```bash
 sudo add-apt-repository ppa:deadsnakes/ppa
