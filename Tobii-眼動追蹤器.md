@@ -18,7 +18,7 @@
 
 
 
-_**重要事項：**_ 如果您使用的是 **Tobii 4C 追蹤器**，且希望在眼部追蹤之外同時使用頭部追蹤，則需要安裝 **Tobii Experience** 的特殊測試版驅動程式。如需更多資訊，請查看[此頁面](https://help.tobii.com/hc/en-us/articles/4408130344337-Head-tracking-is-no-longer-working-for-those-using-Tobii-Core)。下文亦將對此進行更詳細的說明。
+_**重要事項：** _ 如果您使用的是 **Tobii 4C 追蹤器**，且希望在眼部追蹤之外同時使用頭部追蹤，則需要安裝 **Tobii Experience** 的特殊測試版驅動程式。如需更多資訊，請查看[此頁面](https://help.tobii.com/hc/en-us/articles/4408130344337-Head-tracking-is-no-longer-working-for-those-using-Tobii-Core)。下文亦將對此進行更詳細的說明。
 
 
 

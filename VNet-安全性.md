@@ -6,7 +6,7 @@
 
 
 
-> :warning: 此文章亦有中文版：https://jiaoma.tw/2023/10/vnet-security/ ❤️ 感謝 **dd-han** 的翻譯！
+> :warning: 此文章亦有中文版：https://jiaoma.tw/2023/10/vnet-security/ ❤️ 感謝 **呆呆翰** 的翻譯！
 
 
 

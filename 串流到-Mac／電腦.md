@@ -110,7 +110,7 @@ VTube Studio 透過您的區域網路（TCP／UDP）或 USB 將臉部追蹤資�
 
 
 
-⚠️ **重要提醒：**在 Windows 系統上，如果您想透過 **USB** 連線您的 iPhone／iPad，必須安裝 [iTunes](https://apps.microsoft.com/detail/9PB2MZ1ZMB1S?hl=zh-tw&gl=tw) 或 [Apple 裝置](https://apps.microsoft.com/detail/9NP83LWLPZ9K?hl=zh-tw&gl=tw)應用程式。如果安裝 iTunes，它平時不需要保持開啟，只需初次啟動過一次即可。原因是它會在 Windows 背景啟動與 iOS 裝置通訊所必需的系統服務，VTube Studio 隨後才能透過該背景服務連線至您的 iPhone／iPad。 ⚠️
+⚠️ **重要提醒：** 在 Windows 系統上，如果您想透過 **USB** 連線您的 iPhone／iPad，必須安裝 [iTunes](https://apps.microsoft.com/detail/9PB2MZ1ZMB1S?hl=zh-tw&gl=tw) 或 [Apple 裝置](https://apps.microsoft.com/detail/9NP83LWLPZ9K?hl=zh-tw&gl=tw)應用程式。如果安裝 iTunes，它平時不需要保持開啟，只需初次啟動過一次即可。原因是它會在 Windows 背景啟動與 iOS 裝置通訊所必需的系統服務，VTube Studio 隨後才能透過該背景服務連線至您的 iPhone／iPad。 ⚠️
 
 
 

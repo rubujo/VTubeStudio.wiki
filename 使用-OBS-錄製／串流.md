@@ -18,7 +18,7 @@
 
 
 
-* **速度極快 （**幾乎零 CPU 佔用，完全透過 GPU 記憶體高速傳輸）。
+* **速度極快 **（幾乎零 CPU 佔用，完全透過 GPU 記憶體高速傳輸）。
 
 * 畫質極高且原生支援透明通道（完全無需使用綠幕色彩去背）。
 
@@ -60,7 +60,7 @@
 
 
 
-若要在 OBS 中獲得最準確的色彩表現，請務必將「**混合模式（Composite mode）**」設定為「**預乘 Alpha（Premultiplied Alpha）**」。如果您的模型包含半透明部位，或者您啟用了泛光（Bloom）等[後製視覺特效](https://github.com/rubujo/VTubeStudio/wiki/視覺效果)，此設定至關重要。若未使用預乘 Alpha，這些光影特效若未置於模型上方會被硬生生裁切截斷，或者顏色會產生異常。使用預乘 Alpha 時，請確保在 VTube Studio 中將背景選取為「透明黑色（TRANSPARENT BLACK）」。
+若要在 OBS 中獲得最準確的色彩表現，請務必將「**混合模式（Composite mode）** 」設定為「**預乘 Alpha（Premultiplied Alpha）** 」。如果您的模型包含半透明部位，或者您啟用了泛光（Bloom）等[後製視覺特效](https://github.com/rubujo/VTubeStudio/wiki/視覺效果)，此設定至關重要。若未使用預乘 Alpha，這些光影特效若未置於模型上方會被硬生生裁切截斷，或者顏色會產生異常。使用預乘 Alpha 時，請確保在 VTube Studio 中將背景選取為「透明黑色（TRANSPARENT BLACK）」。
 
 
 
@@ -92,11 +92,11 @@
 
 
 
-**在 macOS 系統上，OBS 不支援此透明擷取功能**，因此請在此處挑選任意單色背景。接著可以在 OBS 中透過「**色度金鑰（色度去背，Chroma Key）**」濾鏡將該背景顏色去背去除。請注意：背景顏色不可與 Live2D 模型身上的顏色重複，否則模型的相應部位也會被意外挖空變透明。
+**在 macOS 系統上，OBS 不支援此透明擷取功能**，因此請在此處挑選任意單色背景。接著可以在 OBS 中透過「**色度金鑰（色度去背，Chroma Key）** 」濾鏡將該背景顏色去背去除。請注意：背景顏色不可與 Live2D 模型身上的顏色重複，否則模型的相應部位也會被意外挖空變透明。
 
 
 
-在 OBS 中新增背景後，新增一個 VTube Studio 擷取來源。請在來源清單中選擇「**遊戲擷取（Game Capture）**」。此來源支援透明背景，但僅適用於 Windows 平台。
+在 OBS 中新增背景後，新增一個 VTube Studio 擷取來源。請在來源清單中選擇「**遊戲擷取（Game Capture）** 」。此來源支援透明背景，但僅適用於 Windows 平台。
 
 在 macOS 上，類似的選項稱為 **"Syphon Client"**，但在 macOS 10.14 Mojave 之後的版本已無法正常運作，因此在 Mac 上需要使用一般「視窗擷取」搭配色度去背濾鏡。
 
@@ -136,11 +136,11 @@ NDI 串流的畫質與延遲表現極佳，原生支援透明背景（完全無�
 
 
 
-**OBS NDI 外掛介紹頁面：**https://obsproject.com/forum/resources/obs-ndi-newtek-ndi%E2%84%A2-integration-into-obs-studio.528/
+**OBS NDI 外掛介紹頁面：** https://obsproject.com/forum/resources/obs-ndi-newtek-ndi%E2%84%A2-integration-into-obs-studio.528/
 
 
 
-**OBS NDI 外掛下載（Win／Mac）：**https://github.com/Palakis/obs-ndi/releases/tag/4.9.1
+**OBS NDI 外掛下載（Win／Mac）：** https://github.com/Palakis/obs-ndi/releases/tag/4.9.1
 
 
 
@@ -168,7 +168,7 @@ VTube Studio 允許您在 NDI 4 與 NDI 5 之間切換。若您的電腦運作�
 
 
 
-此功能的運作原理與 NDI 類似。只需在 **VTube Studio 設定中啟用虛擬攝影機**，切換至檢色器背景並確認勾選了「**在 OBS 中透明（Transparent in OBS）**」。
+此功能的運作原理與 NDI 類似。只需在 **VTube Studio 設定中啟用虛擬攝影機**，切換至檢色器背景並確認勾選了「**在 OBS 中透明（Transparent in OBS）** 」。
 
 
 

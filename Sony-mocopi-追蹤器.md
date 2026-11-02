@@ -14,7 +14,7 @@
 
 
 
-**日文教學：**https://xyn.sony.net/ja/developer/technical/mocopi/mocopi_vtubestudio_howto
+**日文教學：** https://xyn.sony.net/ja/developer/technical/mocopi/mocopi_vtubestudio_howto
 
 
 
@@ -54,7 +54,7 @@ https://www.sony.co.jp/en/Products/mocopi-dev/en/downloads/DownloadInfo.html#RAY
 
 
 
-**注意：**該模型可自由在直播中使用，但可能包含某些規範限制。下載模型前請務必詳閱隨附的*角色授權合約（Character License Agreement）*。
+**注意：** 該模型可自由在直播中使用，但可能包含某些規範限制。下載模型前請務必詳閱隨附的*角色授權合約（Character License Agreement）*。
 
 
 
@@ -66,7 +66,7 @@ https://www.sony.co.jp/en/Products/mocopi-dev/en/downloads/DownloadInfo.html#RAY
 
 
 
-* **mocopi iOS／Android 應用程式：**在您的智慧型手機上執行，接收來自 mocopi 追蹤器的感應資料，接著透過區域網路／Wi-Fi 將資料傳送至電腦上的 VTube Studio。
+* **mocopi iOS／Android 應用程式：** 在您的智慧型手機上執行，接收來自 mocopi 追蹤器的感應資料，接著透過區域網路／Wi-Fi 將資料傳送至電腦上的 VTube Studio。
 
   * **免費**。
 
@@ -74,7 +74,7 @@ https://www.sony.co.jp/en/Products/mocopi-dev/en/downloads/DownloadInfo.html#RAY
 
 
 
-* **mocopi 電腦桌面應用程式（PC app）：**直接在您的 PC 上執行並接收來自 mocopi 追蹤器的資料。此方式需要搭配 [Sony mocopi USB 感應資料接收器（sensor data receiver）](https://www.bhphotovideo.com/c/product/1878122-REG/sony_qmpr1_sensor_data_receiver_for.html)並插在電腦的 USB 連接埠上，隨後透過本地網路傳送到同一台 PC 上的 VTube Studio。
+* **mocopi 電腦桌面應用程式（PC app）：** 直接在您的 PC 上執行並接收來自 mocopi 追蹤器的資料。此方式需要搭配 [Sony mocopi USB 感應資料接收器（sensor data receiver）](https://www.bhphotovideo.com/c/product/1878122-REG/sony_qmpr1_sensor_data_receiver_for.html)並插在電腦的 USB 連接埠上，隨後透過本地網路傳送到同一台 PC 上的 VTube Studio。
 
   * 電腦版應用程式搭配 USB 接收器需**按月訂閱**。
 
@@ -98,11 +98,11 @@ https://www.sony.co.jp/en/Products/mocopi-dev/en/downloads/DownloadInfo.html#RAY
 
 
 
-在設定模型時，VTube Studio 預設會在追蹤參數清單中隱藏 mocopi 相關參數。如果您想使用 mocopi，請確保在 VTube Studio 的 mocopi 設定中開啟 「**顯示追蹤參數」（Show tracking parameters）**。
+在設定模型時，VTube Studio 預設會在追蹤參數清單中隱藏 mocopi 相關參數。如果您想使用 mocopi，請確保在 VTube Studio 的 mocopi 設定中開啟 「**顯示追蹤參數」（Show tracking parameters）** 。
 
 
 
-**關於 mocopi 追蹤參數範圍的重要說明：**下方清單中列出的參數範圍僅為 VTube Studio 在建立新參數對應時採用的預設最小／最大值。對於某些參數（例如 `MocopiAngleX`，標示範圍為 [-30, 30]），數值實際上可以遠超出此範圍。而對於標示 [-180, 180] 範圍的參數，則無法超出該範圍：一旦參數達到一端邊界，便會瞬間跳轉至另一端（360° 旋轉，以 0 為中心，向兩側各 180°）。
+**關於 mocopi 追蹤參數範圍的重要說明：** 下方清單中列出的參數範圍僅為 VTube Studio 在建立新參數對應時採用的預設最小／最大值。對於某些參數（例如 `MocopiAngleX`，標示範圍為 [-30, 30]），數值實際上可以遠超出此範圍。而對於標示 [-180, 180] 範圍的參數，則無法超出該範圍：一旦參數達到一端邊界，便會瞬間跳轉至另一端（360° 旋轉，以 0 為中心，向兩側各 180°）。
 
 
 
@@ -116,123 +116,123 @@ https://www.sony.co.jp/en/Products/mocopi-dev/en/downloads/DownloadInfo.html#RAY
 
 * `MocopiConnected`
 
-  * **範圍：**[0, 1]
+  * **範圍：** [0, 1]
 
-  * **說明：**當 VTube Studio 的 mocopi 接收器關閉或目前未接收到資料時為 0；接收到 mocopi 資料時為 1。
+  * **說明：** 當 VTube Studio 的 mocopi 接收器關閉或目前未接收到資料時為 0；接收到 mocopi 資料時為 1。
 
 * `MocopiHipAngleZ`
 
-  * **範圍：**[-30, 30]
+  * **範圍：** [-30, 30]
 
-  * **說明：**臀部左右擺動角度。負值為向左，正值為向右。
+  * **說明：** 臀部左右擺動角度。負值為向左，正值為向右。
 
 * `MocopiAngleX`
 
-  * **範圍：**[-30, 30]
+  * **範圍：** [-30, 30]
 
-  * **說明：**頭部左右旋轉（搖頭）。
+  * **說明：** 頭部左右旋轉（搖頭）。
 
 * `MocopiAngleY`
 
-  * **範圍：**[-30, 30]
+  * **範圍：** [-30, 30]
 
-  * **說明：**頭部上下旋轉（點頭）。
+  * **說明：** 頭部上下旋轉（點頭）。
 
 * `MocopiAngleZ`
 
-  * **範圍：**[-30, 30]
+  * **範圍：** [-30, 30]
 
-  * **說明：**頭部向左／右側傾斜。
+  * **說明：** 頭部向左／右側傾斜。
 
 * `MocopiBodyAngleX`
 
-  * **範圍：**[-10, 10]
+  * **範圍：** [-10, 10]
 
-  * **說明：**身體左右旋轉。
+  * **說明：** 身體左右旋轉。
 
 * `MocopiBodyAngleY`
 
-  * **範圍：**[-10, 10]
+  * **範圍：** [-10, 10]
 
-  * **說明：**身體向前／後傾斜旋轉。
+  * **說明：** 身體向前／後傾斜旋轉。
 
 * `MocopiBodyAngleZ`
 
-  * **範圍：**[-10, 10]
+  * **範圍：** [-10, 10]
 
-  * **說明：**身體向左／右側傾斜旋。
+  * **說明：** 身體向左／右側傾斜旋。
 
 * `MocopiBodyPositionX`
 
-  * **範圍：**[-1, 1]
+  * **範圍：** [-1, 1]
 
-  * **說明：**身體絕對座標位置：X。
+  * **說明：** 身體絕對座標位置：X。
 
 * `MocopiBodyPositionY`
 
-  * **範圍：**[-1, 1]
+  * **範圍：** [-1, 1]
 
-  * **說明：**身體絕對座標位置：Y。
+  * **說明：** 身體絕對座標位置：Y。
 
 * `MocopiBodyPositionZ`
 
-  * **範圍：**[-1, 1]
+  * **範圍：** [-1, 1]
 
-  * **說明：**身體絕對座標位置：Z。
+  * **說明：** 身體絕對座標位置：Z。
 
 * `MocopiUpperArmLeftAngleY` ／ `MocopiUpperArmRightAngleY`
 
-  * **範圍：**[-90, 90]
+  * **範圍：** [-90, 90]
 
-  * **說明：**左／右上手臂向前／後旋轉。
+  * **說明：** 左／右上手臂向前／後旋轉。
 
 * `MocopiUpperArmLeftAngleZ` ／ `MocopiUpperArmRightAngleZ`
 
-  * **範圍：**[-180, 180]
+  * **範圍：** [-180, 180]
 
-  * **說明：**左／右上手臂向上／下旋轉（360° 旋轉）。
+  * **說明：** 左／右上手臂向上／下旋轉（360° 旋轉）。
 
 * `MocopiLowerArmLeftAngleX` ／ `MocopiLowerArmRightAngleX`
 
-  * **範圍：**[-180, 180]
+  * **範圍：** [-180, 180]
 
-  * **說明：**左／右手腕旋轉（360° 旋轉）。
+  * **說明：** 左／右手腕旋轉（360° 旋轉）。
 
 * `MocopiLowerArmLeftAngleY` ／ `MocopiLowerArmRightAngleY`
 
-  * **範圍：**[-90, 90]
+  * **範圍：** [-90, 90]
 
-  * **說明：**左／右下手臂向前／後旋轉。
+  * **說明：** 左／右下手臂向前／後旋轉。
 
 * `MocopiLowerArmLeftAngleZ` ／ `MocopiLowerArmRightAngleZ`
 
-  * **範圍：**[-180, 180]
+  * **範圍：** [-180, 180]
 
-  * **說明：**左／右下手臂彎曲（360° 旋轉）。當上手臂向內指時數值可能變為負數。
+  * **說明：** 左／右下手臂彎曲（360° 旋轉）。當上手臂向內指時數值可能變為負數。
 
 * `MocopiUpperLegLeftAngleY` ／ `MocopiUpperLegRightAngleY`
 
-  * **範圍：**[-30, 30]
+  * **範圍：** [-30, 30]
 
-  * **說明：**左／右大腿向前／後旋轉。
+  * **說明：** 左／右大腿向前／後旋轉。
 
 * `MocopiUpperLegLeftAngleZ` ／ `MocopiUpperLegRightAngleZ`
 
-  * **範圍：**[-30, 30]
+  * **範圍：** [-30, 30]
 
-  * **說明：**左／右大腿向側邊外開旋轉。
+  * **說明：** 左／右大腿向側邊外開旋轉。
 
 * `MocopiLowerLegLeftAngleY` ／ `MocopiLowerLegRightAngleY`
 
-  * **範圍：**[-30, 30]
+  * **範圍：** [-30, 30]
 
-  * **說明：**左／右小腿向前／後彎曲旋轉。
+  * **說明：** 左／右小腿向前／後彎曲旋轉。
 
 * `MocopiLowerLegLeftAngleZ` ／ `MocopiLowerLegRightAngle`
 
-  * **範圍：**[-30, 30]
+  * **範圍：** [-30, 30]
 
-  * **說明：**左／右小腿向側邊旋轉。
+  * **說明：** 左／右小腿向側邊旋轉。
 
 
 
