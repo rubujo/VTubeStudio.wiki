@@ -20,7 +20,7 @@ Web 物品基本上就像「OBS 瀏覽器來源」（同樣使用 CEF），只�
 
 * Web 物品亦可與物品場景搭配使用，因此您可以使用快速鍵載入帶有特定預設設定／URL 的 Web 物品。
 
-* Web 物品**不會**透過 [VNet 多人遊戲](https://github.com/rubujo/VTubeStudio/wiki/VNet-多人連線)進行同步。在連線聯動時，它們僅會在您自己的畫面中顯示。
+* Web 物品**不會**透過 [VNet 多人連線](https://github.com/rubujo/VTubeStudio/wiki/VNet-多人連線)進行同步。在連線聯動時，它們僅會在您自己的畫面中顯示。
 
 * 您也可以使用**快速鍵**來執行生成新的 Web 物品、刪除它們或將其靜音／取消靜音等操作。
 
@@ -90,7 +90,7 @@ Web 物品將連同其 URL、解析度、位置、靜音狀態等一同儲存在
 
 Web 物品具有以下各項限制：
 
-* 它們**不會透過 [VNet 多人遊戲](https://github.com/rubujo/VTubeStudio/wiki/VNet-多人連線)進行同步**。同步瀏覽器上下文將極度不安全。在連線聯動期間，您的 Web 物品僅會在您自己的一側顯示。
+* 它們**不會透過 [VNet 多人連線](https://github.com/rubujo/VTubeStudio/wiki/VNet-多人連線)進行同步**。同步瀏覽器上下文將極度不安全。在連線聯動期間，您的 Web 物品僅會在您自己的一側顯示。
 
 * 在 Web 物品中播放高解析度影片時，效能並非最佳。如果您遇到效能問題，或同時播放多個 YouTube 影片時，建議將 Web 物品的解析度維持在 1024 像素以下。
 

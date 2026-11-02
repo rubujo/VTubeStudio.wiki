@@ -8,7 +8,7 @@
 
 **VNet 只是您在聯動中可以使用的其中一種工具。** 在許多情況下，使用基於畫面分享的工具（如 [VDO.Ninja](https://vdo.ninja/)、[Discord](https://discord.com/)、[ping.gg](https://ping.gg/) 或 [MultiV](https://iv.gg/multiv/login)）會是更合適的選擇。
 
-有關 VNet 的一般資訊，請參閱「[多人遊戲](https://github.com/rubujo/VTubeStudio/wiki/VNet-多人連線)」頁面。
+有關 VNet 的一般資訊，請參閱「[VNet 多人連線](https://github.com/rubujo/VTubeStudio/wiki/VNet-多人連線)」頁面。
 
 **簡短版本：**
 

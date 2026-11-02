@@ -1,8 +1,6 @@
 VTube Studio 僅透過 Steam 提供，所有更新都會以此方式分發。但是，下載後，**您可以不透過 Steam 直接啟動 VTube Studio**。
 
-**注意：**
-
-在未透過 Steam 啟動 VTube Studio 的情況下，[多人遊戲（VNet）](https://github.com/rubujo/VTubeStudio/wiki/VNet-多人連線)功能將無法使用。
+**注意：** 在未透過 Steam 啟動 VTube Studio 的情況下，[VNet 多人連線](https://github.com/rubujo/VTubeStudio/wiki/VNet-多人連線)功能將無法使用。
 
 請使用 VTube Studio 主要 `.exe` 檔案旁的 `start_without_steam.bat` 檔案來啟動 VTube Studio。
 
