@@ -30,11 +30,7 @@
 
 
 
-**請注意：VTube Studio 不支援 3D 模型（VRoid／VRM）。**
-
-
-
-如果您使用的是 3D 模型，VTube Studio **將無法**滿足您的需求。建議改用 [VSeeFace](https://www.vseeface.icu/) 來進行追蹤。不過，您可以透過 VTube Studio 提供的高品質 iOS 追蹤資料，在 VSeeFace 中控制您的 3D 模型。[更多相關資訊請參閱此處說明。](https://github.com/rubujo/VTubeStudio/wiki/傳送資料至-VSeeFace)
+**請注意：VTube Studio 不支援 3D 模型（VRoid／VRM）。** 如果您使用的是 3D 模型，VTube Studio **將無法**滿足您的需求。建議改用 [VSeeFace](https://www.vseeface.icu/) 來進行追蹤。不過，您可以透過 VTube Studio 提供的高品質 iOS 追蹤資料，在 VSeeFace 中控制您的 3D 模型。[更多相關資訊請參閱此處說明。](https://github.com/rubujo/VTubeStudio/wiki/傳送資料至-VSeeFace)
 
 
 

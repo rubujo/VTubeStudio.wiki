@@ -1,4 +1,4 @@
-VTube Studio 支援 **Spout2 動態背景 **（**僅限 Windows 系統**）。
+VTube Studio 支援 **Spout2 動態背景** （**僅限 Windows 系統**）。
 
 
 

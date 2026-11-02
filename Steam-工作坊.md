@@ -46,7 +46,7 @@ VTube Studio 允許您使用 **Steam 工作坊**上傳與下載內容。
 
 
 
-如果您要分享模型，**請確認該模型目前已載入**。如果您要分享物品，**請確認該物品已載入 **（僅限該物品，不可有其他物品）。
+如果您要分享模型，**請確認該模型目前已載入**。如果您要分享物品，**請確認該物品已載入** （僅限該物品，不可有其他物品）。
 
 
 
@@ -62,7 +62,7 @@ VTube Studio 允許您使用 **Steam 工作坊**上傳與下載內容。
 
 [[https://raw.githubusercontent.com/wiki/rubujo/VTubeStudio/img/bunny_point.png|alt="重要提示！"|height=59px|width=189px]]<br/>
 
-如果您在 `Artist` 和／或 `Modeler` 欄位中填入**有效的 X（Twitter）網址 **（例如 `https://x.com/YourName` 或 `https://twitter.com/YourName`），在 VTube Studio 中瀏覽工作坊的使用者將會看到可點擊的 X（Twitter）連結（如 `@YourName`）。
+如果您在 `Artist` 和／或 `Modeler` 欄位中填入**有效的 X（Twitter）網址** （例如 `https://x.com/YourName` 或 `https://twitter.com/YourName`），在 VTube Studio 中瀏覽工作坊的使用者將會看到可點擊的 X（Twitter）連結（如 `@YourName`）。
 
 
 

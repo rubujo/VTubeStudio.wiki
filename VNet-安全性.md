@@ -14,7 +14,7 @@
 
 
 
-**VNet 只是您在聯動中可以使用的其中一種工具。**在許多情況下，使用基於畫面分享的工具（如 [VDO.Ninja](https://vdo.ninja/)、[Discord](https://discord.com/)、[ping.gg](https://ping.gg/) 或 [MultiV](https://iv.gg/multiv/login)）會是更合適的選擇。
+**VNet 只是您在聯動中可以使用的其中一種工具。** 在許多情況下，使用基於畫面分享的工具（如 [VDO.Ninja](https://vdo.ninja/)、[Discord](https://discord.com/)、[ping.gg](https://ping.gg/) 或 [MultiV](https://iv.gg/multiv/login)）會是更合適的選擇。
 
 
 
