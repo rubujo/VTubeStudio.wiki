@@ -24,7 +24,7 @@ VTube Studio 可在 **Windows** 與 **macOS** 上接收並使用 mocopi 資料�
 
 Sony mocopi 團隊提供了一款專為 VTube Studio 設定且支援所有 mocopi 參數的 Live2D 範例模型。如果您想體驗 mocopi 功能，或希望以範例模型作為製作自己模型的參考，可以在此免費下載：
 
-https://www.sony.co.jp/en/Products/mocopi-dev/en/downloads/DownloadInfo.html#RAYNOS
+https://xyn.sony.net/en/developer/downloads/mocopi#RAYNOS
 
 下載的檔案名稱為 `RAYNOS-chan-avatar_for_VTubeStudio_v1.0.0.zip​`
 
@@ -38,13 +38,13 @@ https://www.sony.co.jp/en/Products/mocopi-dev/en/downloads/DownloadInfo.html#RAY
 
   * **免費**。
 
-  * 更多資訊：https://www.sony.co.jp/en/Products/mocopi-dev/en/documents/ReceiverPlugin/SendData.html
+  * 更多資訊：https://xyn.sony.net/en/developer/setup/mocopi/senddata
 
 * **mocopi 電腦桌面應用程式（PC app）：** 直接在您的 PC 上執行並接收來自 mocopi 追蹤器的資料。此方式需要搭配 [Sony mocopi USB 感應資料接收器（sensor data receiver）](https://www.bhphotovideo.com/c/product/1878122-REG/sony_qmpr1_sensor_data_receiver_for.html)並插在電腦的 USB 連接埠上，隨後透過本地網路傳送到同一台 PC 上的 VTube Studio。
 
   * 電腦版應用程式搭配 USB 接收器需**按月訂閱**。
 
-  * 更多資訊：https://www.sony.co.jp/en/Products/mocopi-dev/en/documents/mocopiPC/HowTo_mocopiPC.html
+  * 更多資訊：https://xyn.sony.net/en/support/mocopi-pc/howto-mocopipc
 
 這兩款應用程式的基本使用流程相同：連線您的 mocopi 裝置，接著設定與 VTube Studio 的連線。連線至 VTube Studio 時，請在 VTube Studio 中的 mocopi 設定頁面查看您的 IP 位址與指定的連接埠（Port）。然後將該 **IP** 與**連接埠**填入 mocopi 應用程式的第三方連線設定中。
 
